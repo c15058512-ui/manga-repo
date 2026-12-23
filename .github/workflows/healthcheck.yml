@@ -1,0 +1,76 @@
+name: Extension health
+
+on:
+  schedule:
+    - cron: '41 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: nightly-extension-health
+  cancel-in-progress: false
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Probe published catalogue
+        env:
+          INDEX_URL: ${{ vars.HEALTH_INDEX_URL || format('https://raw.githubusercontent.com/{0}/repo/index.json', github.repository) }}
+        run: |
+          node scripts/healthcheck.mjs --index-url "$INDEX_URL" \
+            --watchlist watchlist.fr-en.json --concurrency 16 --out health/reports/report.json
+      - name: Save report
+        uses: actions/upload-artifact@v4
+        with:
+          name: extension-health-${{ github.run_id }}-${{ github.run_attempt }}
+          path: health/reports/report.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Summarize and update tracking issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { summary, generatedAt, upstreamCommit, rows } = require('./health/reports/report.json');
+            const run = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const lines = [
+              `Checked ${summary.total} extensions (${summary.sources} sources) at ${generatedAt}.`,
+              `Upstream: ${upstreamCommit ?? 'unknown'}. [Run and JSON artifact](${run})`,
+              '',
+              `**${summary.failed} failing** • ${summary.iconWarnings} icon warnings • ${summary.skippedHomes} local sources skipped`,
+              '',
+              ...Object.entries(summary.byStatus).map(([status, n]) => `- ${status}: ${n}`),
+            ];
+            for (const status of Object.keys(summary.byStatus)) {
+              if (status === 'ok' || !summary.byStatus[status]) continue;
+              lines.push('', `### ${status}`);
+              for (const row of rows.filter(r => r.status === status)) lines.push(`- \`${row.packageName}\``);
+            }
+            const report = lines.join('\n');
+            await core.summary.addRaw(report).write();
+            if (!summary.failed) return;
+
+            const marker = '<!-- manga-reader:extension-health:v1 -->';
+            const title = 'Nightly extension health: failing packages';
+            const body = marker + '\n' + (report.length <= 64000 ? report :
+              report.slice(0, report.lastIndexOf('\n', 64000)) + '\n\nSee the run summary for the full list.');
+            for await (const { data } of github.paginate.iterator(github.rest.issues.listForRepo, {
+              ...context.repo, state: 'open', creator: 'github-actions[bot]', per_page: 100,
+            })) {
+              const existing = data.find(i => !i.pull_request && i.body?.startsWith(marker));
+              if (existing) {
+                await github.rest.issues.update({ ...context.repo, issue_number: existing.number, title, body });
+                return;
+              }
+            }
+            await github.rest.issues.create({ ...context.repo, title, body });

@@ -8,6 +8,8 @@ Our own extension repository, served in the same format as Keiyoushi so the app 
   - `.github/workflows/sync-snapshot.yml` — hourly snapshot of Keiyoushi + overlay apply → pushes to the `repo` branch.
   - `scripts/apply-overlay.mjs` — applies `patches.json` on top of upstream `index.json` (only when our `versionCode` is higher).
   - `scripts/check-repo.mjs` — validates `index.json` structure and (optionally) checks download links.
+  - `.github/workflows/healthcheck.yml` — nightly published-index check, JSON artifact, run summary and tracking issue.
+  - `scripts/healthcheck.mjs`, `scripts/fetch-evidence.mjs` — report and targeted evidence tools; see [AGENT_RUNBOOK.md](AGENT_RUNBOOK.md) for triage and release gates.
   - `patches.json` — our hot-fix overlay, keyed by extension `packageName`.
   - `watchlist.fr-en.json` — all FR/EN/all-language extensions from the current snapshot (the agent's starting watch set).
 - `repo` branch = generated snapshot served to the app (created by the workflow, never edited by hand):
@@ -30,7 +32,24 @@ node scripts/check-repo.mjs --index path\to\index.json --http --watchlist watchl
 
 # preview overlay application
 node scripts/apply-overlay.mjs --index path\to\index.json --patches patches.json --out path\to\index.patched.json
+
+# Node 20+, no install. Run the offline tests from the repo root.
+node --test
+
+# Network sample; remove --limit for the complete watchlist.
+node scripts/healthcheck.mjs --index path\to\index.json --watchlist watchlist.fr-en.json --limit 5 --out health/reports/sample.json
+
+# Published snapshot, one watched package. Defaults: 8 simultaneous requests, 15000 ms per probe.
+$pkg = 'eu.kanade.tachiyomi.extension.all.achymanga'
+node scripts/healthcheck.mjs --index-url 'https://raw.githubusercontent.com/<owner>/<repo>/repo/index.json' --watchlist watchlist.fr-en.json --only $pkg --concurrency 4 --timeout-ms 10000 --out health/reports/single.json
+
+# Collect text outlines + summary.json in health/evidence/<packageName>/ from a matching local snapshot.
+node scripts/fetch-evidence.mjs --pkg $pkg --index path\to\index.json --out health/evidence
 ```
+
+**Extension health** runs at 03:41 UTC or manually after the first snapshot. It reads the public `repo` branch by default; set the Actions repository variable `HEALTH_INDEX_URL` to override the URL. Enable Issues for the tracking issue. The workflow uses `contents: read` and `issues: write`, keeps the JSON artifact for 30 days and skips issue writes on a clean run. Source failures are report data: check `summary.failed`, not the process exit code. Invalid inputs or a failed index download stop the job.
+
+The checker probes release assets, icons and public home pages. Local-only endpoints are skipped. It does not execute extensions; reader-level tests and automatic repairs require the future runtime and build pipeline.
 
 ## One-time setup when the GitHub account is ready
 
