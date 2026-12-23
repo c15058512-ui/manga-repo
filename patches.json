@@ -1,0 +1,4 @@
+{
+  "_comment": "Our hot-fix overlay. Keyed by extension packageName. A patch applies only if its versionCode is higher than upstream's. Our patched builds must be signed with our key and hosted in our releases (URLs go in apkUrl/jarUrl).",
+  "patches": {}
+}

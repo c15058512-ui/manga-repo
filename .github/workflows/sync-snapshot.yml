@@ -1,0 +1,63 @@
+name: Sync Upstream + Apply Patches
+
+# Keeps our `repo` branch an exact snapshot of Keiyoushi's `repo` branch,
+# with our hot-fix overlay (patches.json on `main`) applied to index.json.
+#
+# Branch layout:
+#   main -> workflow, scripts, patches.json, watchlist(s)
+#   repo -> generated snapshot served to the app (index.json, index.pb, ...)
+#
+# Runs hourly, on every push to main (so patch edits are picked up), or manually.
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build snapshot + apply overlay -> repo branch
+        run: |
+          set -e
+          git clone --depth 1 --branch repo https://github.com/keiyoushi/extensions.git /tmp/upstream
+          cd /tmp/upstream
+          rm -rf .git
+          git init -q -b repo
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          UPSTREAM_COMMIT=$(git ls-remote https://github.com/keiyoushi/extensions.git refs/heads/repo | cut -f1)
+          echo "$UPSTREAM_COMMIT" > .last-upstream-commit
+
+          node "$GITHUB_WORKSPACE/main/scripts/apply-overlay.mjs" \
+            --index ./index.json \
+            --patches "$GITHUB_WORKSPACE/main/patches.json" \
+            --out ./index.json
+
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes since last snapshot."
+          else
+            git commit -q -m "Snapshot: $(date -u +'%Y-%m-%d %H:%M UTC') from keiyoushi @ ${UPSTREAM_COMMIT}"
+            git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+            git push -q --force origin repo
+            echo "Pushed updated repo branch."
+          fi

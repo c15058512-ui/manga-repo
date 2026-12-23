@@ -1,0 +1,8172 @@
+[
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.achymanga",
+  "name": "AchyManga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.ahrigallery",
+  "name": "Ahri Gallery",
+  "languages": [
+   "all",
+   "en",
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 16
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.airibox",
+  "name": "Airibox",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.akuma",
+  "name": "Akuma",
+  "languages": [
+   "all",
+   "en",
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.12",
+  "sourceCount": 27
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.allporncomicsco",
+  "name": "AllPornComics.co",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.asmhentai",
+  "name": "AsmHentai",
+  "languages": [
+   "en",
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.15",
+  "sourceCount": 4
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.baobua",
+  "name": "BaoBua",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.baramangaonline",
+  "name": "Bara Manga Online",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.bookorbit",
+  "name": "BookOrbit",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.buondua",
+  "name": "Buon Dua",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.13",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.cinblue",
+  "name": "Cin.blue",
+  "languages": [
+   "all",
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 4
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.cloudinsect",
+  "name": "CloudInsect",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 10
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.comicfury",
+  "name": "Comic Fury",
+  "languages": [
+   "all",
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 14
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.comicgrowl",
+  "name": "Comic Growl",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.comicklive",
+  "name": "Comick (Unoriginal)",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.9",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.comicomoe",
+  "name": "Comico.moe",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 40
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.comicskingdom",
+  "name": "ComicsKingdom",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.comikey",
+  "name": "Comikey",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.15",
+  "sourceCount": 5
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.commitstrip",
+  "name": "Commit Strip",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.coomer",
+  "name": "Coomer",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.cosplayrule34",
+  "name": "CosplayRule34",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.cosplaytele",
+  "name": "CosplayTele",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.cubari",
+  "name": "Cubari",
+  "languages": [
+   "en",
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.d9comics",
+  "name": "D9 Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.danbooru",
+  "name": "Danbooru",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.dbnewhope",
+  "name": "DB New Hope",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.deviantart",
+  "name": "DeviantArt",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.15",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.digimonweb",
+  "name": "Digimon Web",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.dlsite",
+  "name": "DLsite",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 11
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.doudoudoujin",
+  "name": "DouDouDoujin",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.doujiva",
+  "name": "Doujiva",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.dragonballmultiverse",
+  "name": "Dragon Ball Multiverse",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 37
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.e621",
+  "name": "e621",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.elitebabes",
+  "name": "Elite Babes",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.everiaclub",
+  "name": "Everia.club",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.everiaclubcom",
+  "name": "EveriaClub (unoriginal)",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.fastestmanga",
+  "name": "Fastest Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.66",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.femjoyhunter",
+  "name": "Femjoy Hunter",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.foamgirl",
+  "name": "FoamGirl",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.fourkhd",
+  "name": "4KHD",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.freeadultcomix",
+  "name": "Free Adult Comix",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.fsicomics",
+  "name": "FSI Comics",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 5
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.ftvhunter",
+  "name": "FTV Hunter",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.galleryepic",
+  "name": "Gallery Epic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.gaoqingpao",
+  "name": "Gaoqingpao",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.globalcomix",
+  "name": "GlobalComix",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 37
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.gocomics",
+  "name": "GoComics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.googledrive",
+  "name": "Google Drive",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.grabberzone",
+  "name": "Grabber Zone",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentai20ink",
+  "name": "Hentai20.ink (unoriginal)",
+  "languages": [
+   "all",
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentai3",
+  "name": "3Hentai",
+  "languages": [
+   "all",
+   "en",
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.9",
+  "sourceCount": 28
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentaiclap",
+  "name": "HentaiClap",
+  "languages": [
+   "en",
+   "fr",
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.12",
+  "sourceCount": 8
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentaicosplay",
+  "name": "Hentai Cosplay",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentaienvy",
+  "name": "HentaiEnvy",
+  "languages": [
+   "en",
+   "fr",
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.13",
+  "sourceCount": 8
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentaiera",
+  "name": "HentaiEra",
+  "languages": [
+   "en",
+   "fr",
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.14",
+  "sourceCount": 8
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentaifox",
+  "name": "HentaiFox",
+  "languages": [
+   "en",
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.22",
+  "sourceCount": 5
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentaihand",
+  "name": "HentaiHand",
+  "languages": [
+   "all",
+   "en",
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 34
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentaiimage",
+  "name": "Hentai Image",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentailoop",
+  "name": "HentaiLoop",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentainame",
+  "name": "Hentai.name",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.12",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentaipaw",
+  "name": "HentaiPaw",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentairox",
+  "name": "HentaiRox",
+  "languages": [
+   "en",
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.14",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentairun",
+  "name": "HentaiRun",
+  "languages": [
+   "all",
+   "en",
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 8
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hentaizap",
+  "name": "HentaiZap",
+  "languages": [
+   "en",
+   "fr",
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.14",
+  "sourceCount": 8
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.historyofhyrule",
+  "name": "History of Hyrule",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.hniscantrad",
+  "name": "HNI-Scantrad",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.12",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.holonometria",
+  "name": "HOLONOMETRIA",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.honeytoon",
+  "name": "Honeytoon",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 6
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.imhentai",
+  "name": "IMHentai",
+  "languages": [
+   "en",
+   "fr",
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.28",
+  "sourceCount": 8
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.inkrush",
+  "name": "Inkwell",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.internetarchive",
+  "name": "Internet Archive",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.ithinkilikeyou",
+  "name": "I Think I Like You",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.jagodibuja",
+  "name": "Jago Dibuja",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.jellyfin",
+  "name": "Jellyfin",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.jjcos",
+  "name": "JJCOS",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.joymiihub",
+  "name": "Joymii Hub",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.junmeitu",
+  "name": "Junmeitu",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.kemono",
+  "name": "Kemono",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.kiutaku",
+  "name": "Kiutaku",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.kodokustudio",
+  "name": "Kodoku Studio",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.59",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.koharu",
+  "name": "Koakuma",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.7",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.komga",
+  "name": "Komga",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.77",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.kusowanka",
+  "name": "Kusowanka",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.lanraragi",
+  "name": "LANraragi",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.leagueoflegends",
+  "name": "League of Legends",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 16
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.lectorhentai",
+  "name": "Lector Hentai",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 5
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.lemoon",
+  "name": "Lemoon",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.lezhin",
+  "name": "Lezhin",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 4
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.littlegarden",
+  "name": "Punk Records",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.lunaranime",
+  "name": "Lunar Manga",
+  "languages": [
+   "all",
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.17",
+  "sourceCount": 4
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.luscious",
+  "name": "Luscious",
+  "languages": [
+   "en",
+   "fr",
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.9",
+  "sourceCount": 12
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.magicaltranslators",
+  "name": "Magical Translators",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.manga18fx",
+  "name": "Manga18fx",
+  "languages": [
+   "all",
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.61",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.manga18me",
+  "name": "Manga18Me",
+  "languages": [
+   "all",
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangaball",
+  "name": "Manga Ball",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.8",
+  "sourceCount": 42
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangaclub",
+  "name": "Manga Club",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.0",
+  "sourceCount": 8
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangacrazy",
+  "name": "MangaCrazy",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangadex",
+  "name": "MangaDex",
+  "languages": [
+   "all",
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.7",
+  "sourceCount": 62
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangadna",
+  "name": "MangaDNA",
+  "languages": [
+   "en",
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangadraft",
+  "name": "Manga Draft",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangafire",
+  "name": "MangaFire",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.44",
+  "sourceCount": 7
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangaforfree",
+  "name": "MangaForFree.net",
+  "languages": [
+   "en",
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.69",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangalotus",
+  "name": "Manga Lotus (unoriginal)",
+  "languages": [
+   "all",
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 5
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangamillion",
+  "name": "Manga Million",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 108
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangamulti",
+  "name": "Manga Multi",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 7
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangaomega",
+  "name": "Manga Omega",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangaplus",
+  "name": "MANGA Plus by SHUEISHA",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.70",
+  "sourceCount": 9
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangapluscreators",
+  "name": "MANGA Plus Creators by SHUEISHA",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangasincensura",
+  "name": "Mangas Sin Censura",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangataro",
+  "name": "MangaTaro",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangatoon",
+  "name": "MangaToon (Limited)",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 8
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mangaup",
+  "name": "Manga UP!",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mango",
+  "name": "Mango",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.manhuarm",
+  "name": "Manhuarm",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.4",
+  "sourceCount": 7
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.manhwa18cc",
+  "name": "Manhwa18.cc",
+  "languages": [
+   "en",
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.manhwa18net",
+  "name": "Manhwa18.net",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.manhwaclubnet",
+  "name": "ManhwaClub.net",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.68",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.manhwadashraw",
+  "name": "Manhwa-raw",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.70",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.manta",
+  "name": "Manta Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.13",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mayotune",
+  "name": "MayoTune",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.metarthunter",
+  "name": "Metart Hunter",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.misskon",
+  "name": "MissKon",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.mitaku",
+  "name": "Mitaku",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.myreadingmanga",
+  "name": "MyReadingManga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 13
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.naisho",
+  "name": "Naisho",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.nakedpics",
+  "name": "NakedPics",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.namicomi",
+  "name": "NamiComi",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 28
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.networkshare",
+  "name": "Network Share",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.0",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.nhentaicom",
+  "name": "nHentai.com (unoriginal)",
+  "languages": [
+   "all",
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.4",
+  "sourceCount": 19
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.nhentaito",
+  "name": "NHentai.to",
+  "languages": [
+   "en",
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.13",
+  "sourceCount": 5
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.nhentaiwebsite",
+  "name": "NHentai.website",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.12",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.nhentaixxx",
+  "name": "NHentai.xxx",
+  "languages": [
+   "en",
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.13",
+  "sourceCount": 4
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.nhentaiyaoi",
+  "name": "nHentai Yaoi",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.niadd",
+  "name": "Niadd",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.7",
+  "sourceCount": 7
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.novelcool",
+  "name": "NovelCool",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 7
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.nsfwalbum",
+  "name": "NSFWalbum",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.onepiecefans",
+  "name": "One Piece Fans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.onisaga",
+  "name": "OniSaga",
+  "languages": [
+   "all",
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.8",
+  "sourceCount": 8
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.onlyhaven",
+  "name": "OnlyHaven",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.ososedki",
+  "name": "OSOSEDKI",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.pandachaika",
+  "name": "PandaChaika",
+  "languages": [
+   "all",
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 5
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.pawchive",
+  "name": "Pawchive",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.9",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.peppercarrot",
+  "name": "Pepper&Carrot",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.photos18",
+  "name": "Photos18",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.pixiv",
+  "name": "Pixiv",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 5
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.playmatehunter",
+  "name": "Playmate Hunter",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.plumics",
+  "name": "Plumics",
+  "languages": [
+   "fr",
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.pornpics",
+  "name": "PornPics",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 8
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.pornsticky",
+  "name": "PornSticky",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.projectsuki",
+  "name": "Project Suki",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.qtoonunoriginal",
+  "name": "Qtoon (unoriginal)",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 4
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.rawkumame",
+  "name": "MangaMachina",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.4",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.rokuhentai",
+  "name": "RokuHentai",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.rule34",
+  "name": "Rule34",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.sandraandwoo",
+  "name": "Sandra and Woo",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.sankakucomplex",
+  "name": "Sankaku Complex",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.saymanhwa",
+  "name": "SayManhwa",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.5",
+  "sourceCount": 26
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.seanime",
+  "name": "Seanime",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.seinagi",
+  "name": "Seinagi",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.7",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.seraphicdeviltry",
+  "name": "SeraphicDeviltry",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.68",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.sexkomix2",
+  "name": "SexKomix2",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 5
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.simplyhentai",
+  "name": "Simply Hentai",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 10
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.stashapp",
+  "name": "StashApp",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.susunova",
+  "name": "Susunova",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.swarm",
+  "name": "Swarm",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 13
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.swordmangas",
+  "name": "SwordMangas",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.sxypix",
+  "name": "SxyPix",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.taddyink",
+  "name": "Taddy INK (Webtoons)",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.tappytoon",
+  "name": "Tappytoon",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.6",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.thehentai",
+  "name": "The Hentai",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.thelibraryofohara",
+  "name": "The Library of Ohara",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 6
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.toomics",
+  "name": "Toomics",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 9
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.toonlook",
+  "name": "ToonLook",
+  "languages": [
+   "all",
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 3
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.toonspace",
+  "name": "ToonSpace",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 13
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.toonsutra",
+  "name": "Toonsutra",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.0",
+  "sourceCount": 12
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.twicomi",
+  "name": "Twicomi",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.v2ph",
+  "name": "V2PH",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.vinnieVeritas",
+  "name": "Vinne Veritas - CCC",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.webcomics",
+  "name": "Webcomics",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.14",
+  "sourceCount": 5
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.webtoons",
+  "name": "Webtoons.com",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.7",
+  "sourceCount": 7
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.wporncomics",
+  "name": "W Porn Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 4
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.xarthunter",
+  "name": "XArt Hunter",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.xasiatalbums",
+  "name": "Xasiat Albums",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.xcomic",
+  "name": "XCOMIC",
+  "languages": [
+   "all",
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.12",
+  "sourceCount": 77
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.xiutaku",
+  "name": "Xiutaku",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.xkcd",
+  "name": "xkcd",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 5
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.yabai",
+  "name": "Yabai",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.yaoihavenreborn",
+  "name": "Yaoi Haven Reborn",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.yaoimangaonline",
+  "name": "Yaoi Manga Online",
+  "languages": [
+   "all",
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 6
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.yaoime",
+  "name": "Yaoi.me",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.4",
+  "sourceCount": 23
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.yellownote",
+  "name": "YellowNote",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 5
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.yespornpics",
+  "name": "YesPornPics",
+  "languages": [
+   "all"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.yskcomics",
+  "name": "YSK Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.all.zealplane",
+  "name": "ZealPlane",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.aethonwebcomics",
+  "name": "Aethon Webcomics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.akazascans",
+  "name": "Akaza Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.allanime",
+  "name": "AllManga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.32",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.allporncomic",
+  "name": "AllPornComic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.71",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.allporncomicio",
+  "name": "AllPornComic.io",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.alphamanga",
+  "name": "Alpha Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.apcomics",
+  "name": "AP Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.aquamanga",
+  "name": "Aqua Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.85",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.arcrelight",
+  "name": "Arc-Relight",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.arenascans",
+  "name": "Arena Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.arknightscomics",
+  "name": "Arknights Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.armageddon",
+  "name": "SilentQuill",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.artlapsa",
+  "name": "Art Lapsa",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.40",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.arvenscans",
+  "name": "Vortex Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.93",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.arvenscansnet",
+  "name": "Arven Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.aryascans",
+  "name": "BrainRotComics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.69",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.asmotoon",
+  "name": "Asmodeus Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.38",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.assortedscans",
+  "name": "Assorted Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.asterscans",
+  "name": "Aster Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.asurascans",
+  "name": "Asura Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.72",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.asuratoons",
+  "name": "Asuratoons (unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.athreascans",
+  "name": "Athrea Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.atsumaru",
+  "name": "Atsumaru",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.30",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.aurora",
+  "name": "aurora",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.azuki",
+  "name": "Omoi",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.babesource",
+  "name": "BabeSource",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.babesrater",
+  "name": "Babes Rater",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.baetoon",
+  "name": "Baetoon",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.bakaloli",
+  "name": "Bakaloli",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.bakkin",
+  "name": "Bakkin",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.bakkinselfhosted",
+  "name": "Bakkin Self-hosted",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.batcave",
+  "name": "BatCave",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.14",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.battleinfivesecondsaftermeeting",
+  "name": "Battle In 5 Seconds After Meeting",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.bbato",
+  "name": "Bbato",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.bookwalker",
+  "name": "BookWalker",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.boratscans",
+  "name": "Borat Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.broccolisoup",
+  "name": "Broccoli Soup",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.bunmanga",
+  "name": "Bun Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.buttsmithy",
+  "name": "buttsmithy",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.cartoonporn",
+  "name": "CartoonPorn",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.cathexis",
+  "name": "Cathexis",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.characterdesignreferences",
+  "name": "Character Design References",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.chikari",
+  "name": "Chikari",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.clanmanhwa",
+  "name": "ClanManhwa",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.clonemanga",
+  "name": "Clone Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.clowncorps",
+  "name": "Clown Corps",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.cocomic",
+  "name": "Cocomic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.69",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.coffeemangaunoriginal",
+  "name": "Coffee Manga (Unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.61",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.collectedcurios",
+  "name": "Collected Curios",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.colorizedmangas",
+  "name": "Colorized Mangas",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.comicasura",
+  "name": "Comic Asura",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.7",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.comichubfree",
+  "name": "ComicHubFree",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.comicland",
+  "name": "ComicLand",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.comix",
+  "name": "Comix",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.71",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.comizy",
+  "name": "Comizy",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.14",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.complexbowler",
+  "name": "Complex Bowler",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.coolmic",
+  "name": "Coolmic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.crunchyrollmanga",
+  "name": "Crunchyroll Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.cucumbermanga",
+  "name": "Cucumber Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.cutiecomics",
+  "name": "Cutie Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.dankefurslesen",
+  "name": "Danke fürs Lesen",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.darklegacycomics",
+  "name": "Dark Legacy Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.darkscience",
+  "name": "Dark Science",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.darthsdroids",
+  "name": "Darths & Droids",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.dashtoon",
+  "name": "Dashtoon",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.dcuniverseinfinite",
+  "name": "DC Universe Infinite",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.deathtollscans",
+  "name": "Death Toll Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.7",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.decadencescans",
+  "name": "Decadence Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.68",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.desirescans",
+  "name": "DesireScans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.digitalcomicmuseum",
+  "name": "Digital Comic Museum",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.divascans",
+  "name": "Diva Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.37",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.dorotoons",
+  "name": "Doro Toons",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.doujinio",
+  "name": "Doujin.io - J18",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.doujins",
+  "name": "Doujins",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.dragontea",
+  "name": "DragonTea",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.71",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.drakescans",
+  "name": "Drake Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.60",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.dreammanga",
+  "name": "Dream-Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.dynasty",
+  "name": "Dynasty Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.eahentai",
+  "name": "EAHentai",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.ebookrenta",
+  "name": "EbookRenta",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.eggporncomics",
+  "name": "Eggporncomics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.egscomics",
+  "name": "El Goonish Shive",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.eighteenporncomic",
+  "name": "18 Porn Comic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.eightmuses",
+  "name": "8Muses",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.eightmusesxxx",
+  "name": "8Muses (unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.elanschool",
+  "name": "Elan School",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.elftoon",
+  "name": "Elf Toon",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.16",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.emaqi",
+  "name": "emaqi",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.erisscans",
+  "name": "Eris Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.32",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.ero18x",
+  "name": "Ero18x",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.erofus",
+  "name": "Erofus",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.erosscans",
+  "name": "Scythe Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.12",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.evascans",
+  "name": "Eva Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.7",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.existentialcomics",
+  "name": "Existential Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.explosm",
+  "name": "Cyanide & Happiness",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.extrafabulouscomics",
+  "name": "Extra Fabulous Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.ezmanga",
+  "name": "EZmanga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.fairiesvstentacles",
+  "name": "Fairies vs Tentacles",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.fanon",
+  "name": "Fanon",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.flamecomics",
+  "name": "Flame Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.fourporncomic",
+  "name": "4PornComic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.frierenonline",
+  "name": "Frieren Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.fropi",
+  "name": "Fropi",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.futapo",
+  "name": "Futapo",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.gakamangas",
+  "name": "GakaMangas",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.galaxydegenscans",
+  "name": "GalaxyDegenScans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.70",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.gedecomix",
+  "name": "GEDE Comix",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.girlstop",
+  "name": "GirlsTop",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.goda",
+  "name": "Goda",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.gourmetscans",
+  "name": "Gourmet Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.grimscans",
+  "name": "Grim Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.31",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.grrlpower",
+  "name": "Grrl Power Comic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.gunnerkriggcourt",
+  "name": "Gunnerkrigg Court",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.guya",
+  "name": "Guya",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.gwtb",
+  "name": "Gone with the Blastwave",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hachirumi",
+  "name": "Hachirumi",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.harimangacouk",
+  "name": "HariManga.co.uk",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.harimangauscom",
+  "name": "HariManga.us.com",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hdporncomics",
+  "name": "HD Porn Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentai18",
+  "name": "Hentai18",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentai1io",
+  "name": "Hentai1.io",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentai20lol",
+  "name": "Hentai20 (Unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentai4free",
+  "name": "Hentai4Free",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaidad",
+  "name": "HentaiDad",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaideck",
+  "name": "HentaiDeck",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaidesi",
+  "name": "Hentai Desi",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaifc",
+  "name": "HentaiFC",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaiforce",
+  "name": "HentaiForce",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaifull",
+  "name": "HentaiFull",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaihere",
+  "name": "HentaiHere",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaikisu",
+  "name": "HentaiKisu",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaikun",
+  "name": "HentaiKun",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentainexus",
+  "name": "HentaiNexus",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.23",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaipill",
+  "name": "HentaiPill",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentairead",
+  "name": "HentaiRead",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaireadio",
+  "name": "HentaiRead.io",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaixcomic",
+  "name": "HentaiXComic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaixdickgirl",
+  "name": "HentaiXDickgirl",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaixyuri",
+  "name": "HentaiXYuri",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentaiyoga",
+  "name": "Hentai.yoga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hentara",
+  "name": "Hentara",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.heytoon",
+  "name": "ToonHey",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hiperdex",
+  "name": "Hiperdex",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.92",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hiveworks",
+  "name": "Hiveworks Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hm2d",
+  "name": "HM2D",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.68",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.honkaiimpact",
+  "name": "HonkaiImpact3",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hotcomics",
+  "name": "HotComics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.5",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hunlightcomics",
+  "name": "Hunlight Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hyakuro",
+  "name": "Hyakuro Translations",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.hypercomic",
+  "name": "HYPERCOMIC",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.ilikecomix",
+  "name": "ILikeComix",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.infernalvoidscans",
+  "name": "Hive Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.75",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.infinitescan",
+  "name": "Infinite-Scan",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.infinityscans",
+  "name": "InfinityScans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.18",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.inkora",
+  "name": "Inkora",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.inkr",
+  "name": "INKR",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.irovedout",
+  "name": "I Roved Out",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.jnovel",
+  "name": "J-Novel",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kaijimangaonline",
+  "name": "Kaiji Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kaizenscan",
+  "name": "Kaizen Scan",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.32",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kaliscanorg",
+  "name": "KaliScan.org (unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kaliscansorg",
+  "name": "KaliScans.org (unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kappabeast",
+  "name": "Kappa Beast",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kaynscans",
+  "name": "Kayn Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.43",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.keenspot",
+  "name": "keenspot",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kemonocafe",
+  "name": "Kemono Café",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kenscans",
+  "name": "Ken Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.40",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kensscan",
+  "name": "Kensscan",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.keroscans",
+  "name": "KeroScans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.10",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kewnscans",
+  "name": "Kewn Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.32",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.killsixbilliondemons",
+  "name": "Kill Six Billion Demons",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kingcomix",
+  "name": "KingComiX",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kingofshojo",
+  "name": "King of Shojo",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kissmangain",
+  "name": "Kissmanga.in",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.70",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kitsunedawn",
+  "name": "Kitsune Dawn",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.33",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kmanga",
+  "name": "K Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.8",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kodansha",
+  "name": "Kodansha",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.komix",
+  "name": "Komix",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kotokotek",
+  "name": "Kotokotek",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.ksgroupscans",
+  "name": "KSGroupScans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kunmangacouk",
+  "name": "KunManga.co.uk",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kunmangaonline",
+  "name": "Kun Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.64",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.kuramanga",
+  "name": "KuraManga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.lagoonscans",
+  "name": "Lagoon Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.lazymonkiscans",
+  "name": "Lazy Monki Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.leslievictims",
+  "name": "Leslie&Victims",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.lgbtics",
+  "name": "Lgbtics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.68",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.lgbtoon",
+  "name": "LGBToon",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.lhtranslation",
+  "name": "LHTranslation",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.lilymanga",
+  "name": "Lily Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.73",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.linkmanga",
+  "name": "LinkManga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.loadingartist",
+  "name": "Loading Artist",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.lolobun",
+  "name": "LoLoBun",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.lovesjanescans",
+  "name": "Lovesjane Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.luascans",
+  "name": "Lua Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.55",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.luminaretranslations",
+  "name": "Luminare Translations",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.lunatoons",
+  "name": "Luna Toons",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.34",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.luxmanga",
+  "name": "LuxManga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.madaradex",
+  "name": "MadaraDex",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.77",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.madarascans",
+  "name": "Madara Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.7",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.madokami",
+  "name": "Madokami",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.21",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.magusmanga",
+  "name": "Magus Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.76",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mahouirexnohentaikarte",
+  "name": "Mahouirexnohentaikarte",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.57",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.maidsamamangaonline",
+  "name": "Read Maid Sama Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manga18club",
+  "name": "Manga18.Club",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manga18free",
+  "name": "Manga18Free",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manga18x",
+  "name": "Manga 18x",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangabat",
+  "name": "Mangabat",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.29",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangabay",
+  "name": "Manga-Bay",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangabolt",
+  "name": "MangaBolt",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangabuddy",
+  "name": "MangaK",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.45",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangacherri",
+  "name": "MangaCherri",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangack",
+  "name": "Mangack",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangacloud",
+  "name": "MangaCloud",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangadass",
+  "name": "Manga Dass",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.60",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangade",
+  "name": "MangaDE",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangademon",
+  "name": "Manga Demon",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangadistrict",
+  "name": "Manga District",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.85",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangadotnet",
+  "name": "MangaDot",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.35",
+  "sourceCount": 108
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangadrama",
+  "name": "Manga Drama",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.12",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangaeclipse",
+  "name": "Manga Eclipse",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangaforfreecom",
+  "name": "Mangaforfree.com",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.69",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangafox",
+  "name": "MangaFox",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangafoxfun",
+  "name": "MangaFox.fun",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.41",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangafreak",
+  "name": "Mangafreak",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangafree",
+  "name": "Mangafree",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangagg",
+  "name": "MangaGG",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.70",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangago",
+  "name": "Mangago",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.46",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangahen",
+  "name": "Gensura",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangahere",
+  "name": "Mangahere",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangahereonl",
+  "name": "MangaHere.onl",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.41",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangahome",
+  "name": "MangaHome",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangahot",
+  "name": "MangaHot",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangahubio",
+  "name": "MangaHub",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.51",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangakakalot",
+  "name": "Mangakakalot",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.32",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangakakalotfun",
+  "name": "Mangakakalot.fun",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.41",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangakatana",
+  "name": "MangaKatana",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangalix",
+  "name": "MangaLix",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangamaniacs",
+  "name": "MangaManiacs",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangamelon",
+  "name": "MangaMelon",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangamo",
+  "name": "Mangamo",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.10",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangamob",
+  "name": "Comivex",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangamtl",
+  "name": "Manga MTL",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manganel",
+  "name": "MangaNel",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.41",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manganelo",
+  "name": "Manganato",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.28",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manganow",
+  "name": "MangaNow",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangaonlinefun",
+  "name": "MangaOnline.fun",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.41",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangaowlio",
+  "name": "MangaOwl.io (unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangapandaonl",
+  "name": "MangaPanda.onl",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.41",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangaparktv",
+  "name": "MangaPark.tv (unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangapill",
+  "name": "MangaPill",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangaplaza",
+  "name": "MangaPlaza",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangarawclub",
+  "name": "MangaGeko",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangareadersite",
+  "name": "MangaReader.site",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.41",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangareadorg",
+  "name": "MangaRead.org",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.69",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangastash",
+  "name": "Mangastash",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangasushi",
+  "name": "Mangasushi",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.69",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangatellers",
+  "name": "Mangatellers",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.7",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangatoday",
+  "name": "MangaToday",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.41",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangatown",
+  "name": "Mangatown",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangatrend",
+  "name": "Manga Trend",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangauno",
+  "name": "Manga.uno",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mangayi",
+  "name": "MangaYi",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhuahot",
+  "name": "ManhuaHot",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhuanext",
+  "name": "Manhuanext",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhuaplus",
+  "name": "Manhua Plus",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.74",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhuaplusorg",
+  "name": "ManhuaPlus (Unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhuaplustop",
+  "name": "ManhuaPlus.top",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhuatop",
+  "name": "ManhuaTop",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.61",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhuausunoriginal",
+  "name": "ManhuaUS (Unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwa18",
+  "name": "Manhwa18",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwa18dash",
+  "name": "Manhwa18Dash",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwa18today",
+  "name": "Manhwa18.today",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwa18tx",
+  "name": "Manhwa18TX",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwa210",
+  "name": "Manhwa210",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwa68",
+  "name": "Manhwa68",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.69",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwabuddy",
+  "name": "ManhwaBuddy",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwaclan",
+  "name": "ManhwaFan",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwacomics",
+  "name": "Manhwa Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwaddict",
+  "name": "Manhwaddict",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwaden",
+  "name": "ManhwaDen",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwagalaxy",
+  "name": "ManhwaGalaxy",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwah",
+  "name": "ManhwaH",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwahubto",
+  "name": "ManhwaHub.to",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwalike",
+  "name": "Manhwalike",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwaonline",
+  "name": "ManhwaOnline",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwaread",
+  "name": "ManhwaRead",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwareads",
+  "name": "Manhwa Reads",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwatoon",
+  "name": "Manhwa Toon",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.69",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwatop",
+  "name": "Manhwatop",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.68",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwaus",
+  "name": "ManhwaUS",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwax",
+  "name": "ManhwaX (unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwaxxl",
+  "name": "HentaiTnT",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwaz",
+  "name": "ManhwaZ",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.44",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.manhwazone",
+  "name": "ManhwaZone",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.megatokyo",
+  "name": "Megatokyo",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mehgazone",
+  "name": "Mehgazone",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.meitoon",
+  "name": "MeiToon",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.31",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mgreadio",
+  "name": "Mgread.io",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.13",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.milftoon",
+  "name": "Milftoon",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.60",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mistscans",
+  "name": "Mist Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.36",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mlbblore",
+  "name": "MLBB Lore",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.monochromecustom",
+  "name": "Monochrome Custom",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.monochromescans",
+  "name": "Monochrome Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.multporn",
+  "name": "Multporn",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.murimscan",
+  "name": "MurimScan",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.57",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.myadultcomics",
+  "name": "MyAdultComics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.myhentaicomics",
+  "name": "MyHentaiComics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.myhentaigallery",
+  "name": "MyHentaiGallery",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mymangalist",
+  "name": "MyMangaList",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.myreadingcomic",
+  "name": "MyReadingComic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.mythtoons",
+  "name": "Myth Toons",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.nexcomic",
+  "name": "NexComic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.ninehentai",
+  "name": "NineHentai",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.ninkocomics",
+  "name": "Ninko Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.nortverse",
+  "name": "Nortverse",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.novelcrow",
+  "name": "NovelCrow",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.68",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.noveldex",
+  "name": "NovelDex",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.12",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.nuviatoon",
+  "name": "Nuvia Toon",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.nuxscans",
+  "name": "Nux Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.nyanukafe",
+  "name": "Nyanu Kafe",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.33",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.nyxscans",
+  "name": "Nyx Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.35",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.ocecomic",
+  "name": "OceComic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.octopusmanga",
+  "name": "OctopusManga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.oglaf",
+  "name": "Oglaf",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.ohjoysextoy",
+  "name": "Oh Joy Sex Toy",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.omegascans",
+  "name": "Omega Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.54",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.onemangaco",
+  "name": "1Manga.co",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.41",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.onemangainfo",
+  "name": "OneManga.info",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.42",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.onepunchmanonline",
+  "name": "One Punch Man Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.onlythebesthentai",
+  "name": "Only The Best Hentai",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.oots",
+  "name": "oots",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.oppaistream",
+  "name": "Oppai Stream",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.orchisasia",
+  "name": "Orchisasia",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.orionscans",
+  "name": "Orion Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.31",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.oriyami",
+  "name": "OriYami",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.otranslations",
+  "name": "O Translations",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.paradisescans",
+  "name": "Paradise Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.25",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.paritehaber",
+  "name": "Paritehaber",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.patchfriday",
+  "name": "Patch Friday",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.petrotechsociety",
+  "name": "Petrotechsociety",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.philiascans",
+  "name": "Philia Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.pmscans",
+  "name": "Rackus",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.9",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.porncomix",
+  "name": "PornComix",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.pornhwadbreader",
+  "name": "PornhwaDB Reader",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.pornhwame",
+  "name": "Pornhwa.me",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.pornhwaz",
+  "name": "Pornhwaz",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.qiscans",
+  "name": "Qi Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.questionablecontent",
+  "name": "Questionable Content",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.ragescans",
+  "name": "Rage Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.randowiz",
+  "name": "Randowiz",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.ravenscans",
+  "name": "Raven Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.7",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readattackontitanshingekinokyojinmanga",
+  "name": "Read Attack on Titan Shingeki no Kyojin Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readberserkmanga",
+  "name": "Read Berserk Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readblackclovermangaonline",
+  "name": "Read Black Clover Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readbleachmangaonline",
+  "name": "Read Bleach Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readbluelockmangaonline",
+  "name": "Read Blue Lock Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readchainsawmanmangaonline",
+  "name": "Read Chainsaw Man Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readcomicsonline",
+  "name": "Read Comics Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readcomicsonlinelol",
+  "name": "ReadComicsOnline.lol",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readfairytailedenszeromangaonline",
+  "name": "Read Fairy Tail & Edens Zero Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readhorimiyaonline",
+  "name": "Read Horimiya Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readichithewitchmangaonline",
+  "name": "Read Ichi the Witch Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readjujutsukaisenmangaonline",
+  "name": "Read Jujutsu Kaisen Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readkagurabachimangaonline",
+  "name": "Read Kagurabachi Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readkingdommangaonline",
+  "name": "Read Kingdom Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readmanga18",
+  "name": "ReadManga18",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readnanatsunotaizai7deadlysinsmangaonline",
+  "name": "Read Nanatsu no Taizai 7 Deadly Sins Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readonepiecemangaonline",
+  "name": "Read One Piece Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readonepunchmanmangaonlinetwo",
+  "name": "Read One-Punch Man Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readsakamotodaysmangaonline",
+  "name": "Read Sakamoto Days Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readsololevelingmangamanhwaonline",
+  "name": "Read Solo Leveling Manga Manhwa Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readtokyoghoulretokyoghoulmangaonline",
+  "name": "Read Tokyo Ghoul Re & Tokyo Ghoul Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.readvagabondmanga",
+  "name": "Read Vagabond Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.reallifecomics",
+  "name": "Real Life Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.reimanga",
+  "name": "ReiManga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.10",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.reinbach",
+  "name": "Reinbach Art",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.renascans",
+  "name": "Renascans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.31",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.revivalscans",
+  "name": "Revival Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.rinkocomics",
+  "name": "Rinko Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.ritharscans",
+  "name": "RitharScans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.38",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.rizzcomic",
+  "name": "Rizz Comic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.19",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.rokaricomics",
+  "name": "RokariComics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.7",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.roliascan",
+  "name": "Rolia Scan",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.rosesquadscans",
+  "name": "Rose Squad Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.rubycomics",
+  "name": "Ruby Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.rule34comic",
+  "name": "Rule34Comic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.ruridragonmangaonline",
+  "name": "RuriDragon Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.s2manga",
+  "name": "S2Manga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.71",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.sabrinaonline",
+  "name": "Sabrina Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.sacachispa",
+  "name": "SACACHISPA",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.sanascans",
+  "name": "Sana Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.31",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.saturdaymorningbreakfastcomics",
+  "name": "Saturday Morning Breakfast Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.schalescans",
+  "name": "Schale Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.schlockmercenary",
+  "name": "Schlock Mercenary",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.setsuscans",
+  "name": "Setsu Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.70",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.shojoscans",
+  "name": "Violet Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.8",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.sirenscans",
+  "name": "Siren Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.35",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.sleepytranslations",
+  "name": "Sleepy Translations",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.snafucomic",
+  "name": "Snafu Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.solarandsundry",
+  "name": "Solar and Sundry",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.spyfakku",
+  "name": "SpyFakku",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.stonescape",
+  "name": "StoneScape",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.sunshinebutterflyscans",
+  "name": "Sunshine Butterfly Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.supermega",
+  "name": "SUPER MEGA",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.suryascans",
+  "name": "Genz Toons",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.65",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.swordscomic",
+  "name": "Swords Comic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.tailspace",
+  "name": "Tailspace",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.tapastic",
+  "name": "Tapas",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.tcbscans",
+  "name": "TCB Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.teamshadowi",
+  "name": "Team Shadowi",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.templescan",
+  "name": "Temple Scan",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.72",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.thebeginningaftertheendmangaonline",
+  "name": "Read The Beginning After The End Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.theblank",
+  "name": "The Blank",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.8",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.thedrawplay",
+  "name": "The Draw Play",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.theduckwebcomics",
+  "name": "The Duck Webcomics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.theexiledheavyknightmangaonline",
+  "name": "Read The Exiled Heavy Knight Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.thefarside",
+  "name": "The Far Side",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.thegirlfromrandomchattingmangaonline",
+  "name": "The Girl from Random Chatting Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.theinterpretationofshadows",
+  "name": "The Interpretation of Shadows",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.thepropertyofhate",
+  "name": "The Property of Hate",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.7",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.thewanderinginn",
+  "name": "The Wandering Inn",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.thunderscans",
+  "name": "Thunder Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.tidalscans",
+  "name": "Tidal Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.timelesstoons",
+  "name": "TimelessToons",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.33",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.tinyview",
+  "name": "Tinyview",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.toongod",
+  "name": "ToonGod",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.71",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.toongodcc",
+  "name": "ToonGod (Unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.toongrab",
+  "name": "ToonGrab",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.toonhub",
+  "name": "Toon Hub",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.toonily",
+  "name": "Toonily",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.85",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.toonilyme",
+  "name": "ToonTop",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.16",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.toonizy",
+  "name": "Toonizy",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.toonkotsu",
+  "name": "Toonkotsu",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.10",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.topmanga",
+  "name": "TopManga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.topmanhua",
+  "name": "Top Manhua",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.73",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.topmanhuafan",
+  "name": "TopManhua.fan",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.toptoon",
+  "name": "Toptoon",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.towerofgodmangaonline",
+  "name": "Tower Of God Manga Online",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.transfusions",
+  "name": "Transfusions",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.tritiniascans",
+  "name": "TritiniaScans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.70",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.tsukicomics",
+  "name": "Tsuki Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.valirscans",
+  "name": "Valir Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.34",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.vgperson",
+  "name": "vgperson",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.9",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.visionhaze",
+  "name": "Vision Haze",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.vixenlogic",
+  "name": "Vixen Logic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.vizshonenjump",
+  "name": "VIZ",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.31",
+  "sourceCount": 2
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.voyceme",
+  "name": "Voyce.Me",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.9",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.vyvymanga",
+  "name": "VyvyManga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.48",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.warforrayuba",
+  "name": "War For Rayuba",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.wearehunger",
+  "name": "KokoMangas",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.68",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.webdexscans",
+  "name": "Webdex Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.57",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.webnex",
+  "name": "Webnex",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.13",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.webnovel",
+  "name": "WebNovel",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.15",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.webtoonhentai",
+  "name": "Webtoon Hentai (unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.webtoonlib",
+  "name": "WebtoonLib",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.webtoonscan",
+  "name": "WebtoonScan",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.webtoonxyz",
+  "name": "WebtoonXYZ",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.70",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.weebcentral",
+  "name": "Weeb Central",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.28",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.wildtoon",
+  "name": "Wildtoon",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.writerscans",
+  "name": "Writer Scans",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.31",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.xlecx",
+  "name": "XlecX",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.xomanga",
+  "name": "XoManga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.xoxocomics",
+  "name": "XOXO Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.18",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.xyzcomics",
+  "name": "XYZ Comics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.yakshacomics",
+  "name": "YakshaComics",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.69",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.yaoihub",
+  "name": "Yaoihub",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.68",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.yaoiscan",
+  "name": "YaoiScan",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.yaoiscanme",
+  "name": "YaoiScan (Unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.yiffcomics",
+  "name": "Yiff Comics (unoriginal)",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.yurivan",
+  "name": "Yurivan",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.zazamanga",
+  "name": "Zazamanga",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.70",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.zinmangaart",
+  "name": "ZinManga.art",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.zinmanganet",
+  "name": "Zinmanga.net",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.64",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.en.zipcomic",
+  "name": "ZipComic",
+  "languages": [
+   "en"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.animesama",
+  "name": "AnimeSama",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.aniverse",
+  "name": "Aniverse",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.aralosbd",
+  "name": "AralosBD",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.astralmanga",
+  "name": "Astral-Manga",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.banchanscan",
+  "name": "Banchan Scan",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.bdplus",
+  "name": "BDplus",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.bigsolo",
+  "name": "BigSolo",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.8",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.blossomscans",
+  "name": "Blossom Scans",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.bluesolo",
+  "name": "Blue Solo",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.7",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.chaostrad",
+  "name": "ChaosTrad",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.comicstracker",
+  "name": "Comics Tracker",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.crunchyscan",
+  "name": "CrunchyScan (unoriginal)",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.dassouscan",
+  "name": "Dassou Scan",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.epsilonscan",
+  "name": "Epsilon Scan",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.fmteam",
+  "name": "FMTEAM",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.11",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.furyosquad",
+  "name": "FuryoSquad",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.hanabook",
+  "name": "Hana Book",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.hentaiorigines",
+  "name": "Hentai Origines",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.59",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.hentaiscanreader",
+  "name": "Hentai Scan Reader",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.hentaiscantrad",
+  "name": "Hentai-Scantrad",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.69",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.hentaizone",
+  "name": "HentaiZone",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.hentaizonebeta",
+  "name": "HentaiZone (Beta)",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.hotmanga",
+  "name": "Hot Manga",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.japscan",
+  "name": "Japscan",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.japscanst",
+  "name": "Japscan (unoriginal)",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.kanakonohast",
+  "name": "Kana Konoha (unoriginal)",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.komiko",
+  "name": "Komiko",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.lanortrad",
+  "name": "LanorTrad",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.lelmanga",
+  "name": "Lelmanga",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.lelscanvf",
+  "name": "Lelscan-VF",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.lesporoiniens",
+  "name": "Les Poroiniens",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.mabrute",
+  "name": "Ma Brute",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.66",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.mangacorporation",
+  "name": "Manga-Corporation",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.8",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.mangadraftst",
+  "name": "Mangadraft (unoriginal)",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.mangahubfr",
+  "name": "MangaHub.fr",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.69",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.mangakawaii",
+  "name": "Mangakawaii",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.mangamoins",
+  "name": "MangaMoins",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.manganova",
+  "name": "MangaNova",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.mangaplexe",
+  "name": "Mangaplexe",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.mangascantrad",
+  "name": "Manga-Scantrad",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.71",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.mangasoriginesfr",
+  "name": "Mangas Kaï",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.63",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.mangasoriginesst",
+  "name": "Mangas Origines (unoriginal)",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.nebulascans",
+  "name": "Nebula Scans",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.0",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.noblescans",
+  "name": "Noble Scans",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.onlyyaoiscantrad",
+  "name": "Only Yaoi Scan Trad",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.onlyyuriscantrad",
+  "name": "Only Yuri Scan Trad",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.ono",
+  "name": "Ono",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.ortegascans",
+  "name": "Ortega Scans",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.pantheonscan",
+  "name": "Pantheon Scan",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.poseidonscans",
+  "name": "Poseidon Scans",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.5",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.rimuscans",
+  "name": "Rimu Scans",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.scanhentaimenu",
+  "name": "X-Manga",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.61",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.scanmanga",
+  "name": "Scan-Manga",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.scanr",
+  "name": "ScanR",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.scanreader",
+  "name": "Scan Reader",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.scantradunion",
+  "name": "Scantrad Union",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.scanvf",
+  "name": "Scan VF",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.2",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.softepsilonscan",
+  "name": "Soft Epsilon Scan",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.6",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.solarisscans",
+  "name": "Solaris Scans",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.4",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.sushiscan",
+  "name": "Sushi-Scan",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.21",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.sushiscanst",
+  "name": "Sushiscan (unoriginal)",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.toonfr",
+  "name": "Toon FR",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.67",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.universotakust",
+  "name": "Univers Otaku (unoriginal)",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.fr.yureiscan",
+  "name": "Yurei Scan",
+  "languages": [
+   "fr"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_MIXED",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.id.pornhwa18",
+  "name": "Pornhwa18",
+  "languages": [
+   "en"
+  ],
+  "nsfw": true,
+  "contentWarning": "CONTENT_WARNING_NSFW",
+  "versionName": "1.6.1",
+  "sourceCount": 1
+ },
+ {
+  "packageName": "eu.kanade.tachiyomi.extension.zh.zazhimi",
+  "name": "Zazhimi",
+  "languages": [
+   "all"
+  ],
+  "nsfw": false,
+  "contentWarning": "CONTENT_WARNING_SAFE",
+  "versionName": "1.6.3",
+  "sourceCount": 1
+ }
+]
