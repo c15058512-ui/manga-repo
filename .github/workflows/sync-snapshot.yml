@@ -32,19 +32,19 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Build snapshot + apply overlay -> repo branch
         run: |
           set -e
           git clone --depth 1 --branch repo https://github.com/keiyoushi/extensions.git /tmp/upstream
           cd /tmp/upstream
+          UPSTREAM_COMMIT=$(git rev-parse HEAD)
           rm -rf .git
           git init -q -b repo
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          UPSTREAM_COMMIT=$(git ls-remote https://github.com/keiyoushi/extensions.git refs/heads/repo | cut -f1)
           echo "$UPSTREAM_COMMIT" > .last-upstream-commit
 
           node "$GITHUB_WORKSPACE/main/scripts/apply-overlay.mjs" \
@@ -52,6 +52,7 @@ jobs:
             --patches "$GITHUB_WORKSPACE/main/patches.json" \
             --out ./index.json
 
+          node "$GITHUB_WORKSPACE/main/scripts/check-repo.mjs" --index ./index.json
           git add -A
           if git diff --cached --quiet; then
             echo "No changes since last snapshot."

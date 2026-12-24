@@ -32,6 +32,14 @@ function fixture(t, index = [upstream, other], patches = initial) {
   return { cwd, run };
 }
 
+test("mirror refresh keeps the Manga Reader label and preserves upstream trust and listings", t => {
+  const index = { name: "Keiyoushi", badgeLabel: "KEI", signingKey: "ab".repeat(32),
+    contact: { website: "https://example.test" }, extensionList: { extensions: [upstream] } };
+  const { cwd } = fixture(t, index, { patches: {} });
+  execFileSync(process.execPath, [overlay, "--index", "index.json", "--patches", "patches.json"], { cwd });
+  assert.deepEqual(readJson(join(cwd, "index.json")), { ...index, name: "Manga Reader", badgeLabel: "MR" });
+});
+
 test("stage a candidate without touching the original files and apply it through the mirror CLI", t => {
   const index = { extensionList: { extensions: [upstream, other] } };
   const { cwd } = fixture(t, index);

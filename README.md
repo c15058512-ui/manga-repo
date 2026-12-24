@@ -6,7 +6,7 @@ Our own extension repository, served in the same format as Keiyoushi so the app 
 
 - `main` branch = tools + our patches:
   - `.github/workflows/sync-snapshot.yml` — hourly snapshot of Keiyoushi + overlay apply → pushes to the `repo` branch.
-  - `scripts/apply-overlay.mjs` — applies `patches.json` on top of upstream `index.json` (only when our `versionCode` is higher).
+  - `scripts/apply-overlay.mjs` — sets the Manga Reader name and MR badge, preserves the upstream signer and applies `patches.json` on top of upstream `index.json` (only when our `versionCode` is higher).
   - `scripts/check-repo.mjs` — validates `index.json` structure and (optionally) checks download links.
   - `.github/workflows/healthcheck.yml` — nightly published-index check, JSON artifact, run summary and tracking issue.
   - `scripts/healthcheck.mjs`, `scripts/fetch-evidence.mjs` — report and targeted evidence tools; see [AGENT_RUNBOOK.md](AGENT_RUNBOOK.md) for triage and release gates.
@@ -17,10 +17,10 @@ Our own extension repository, served in the same format as Keiyoushi so the app 
 - `repo` branch = generated snapshot served to the app (created by the workflow, never edited by hand):
   `index.json`, `index.pb`, `index.html`, `release-assets.json`, `.last-upstream-commit`.
 
-## App-facing URL (once pushed to GitHub)
+## Live Android catalogue
 
 ```
-https://raw.githubusercontent.com/<owner>/<repo>/repo/index.json
+https://raw.githubusercontent.com/c15058512-ui/manga-repo/repo/index.json
 ```
 
 ## Local usage
@@ -43,7 +43,7 @@ node scripts/healthcheck.mjs --index path\to\index.json --watchlist watchlist.fr
 
 # Published snapshot, one watched package. Defaults: 8 simultaneous requests, 15000 ms per probe.
 $pkg = 'eu.kanade.tachiyomi.extension.all.achymanga'
-node scripts/healthcheck.mjs --index-url 'https://raw.githubusercontent.com/<owner>/<repo>/repo/index.json' --watchlist watchlist.fr-en.json --only $pkg --concurrency 4 --timeout-ms 10000 --out health/reports/single.json
+node scripts/healthcheck.mjs --index-url 'https://raw.githubusercontent.com/c15058512-ui/manga-repo/repo/index.json' --watchlist watchlist.fr-en.json --only $pkg --concurrency 4 --timeout-ms 10000 --out health/reports/single.json
 
 # Collect text outlines + summary.json in health/evidence/<packageName>/ from a matching local snapshot.
 node scripts/fetch-evidence.mjs --pkg $pkg --index path\to\index.json --out health/evidence
@@ -93,7 +93,7 @@ The workflow follows a successful **Extension health** run on `main` in this rep
 
 The built-in `GITHUB_TOKEN` needs Actions read and Contents write in this repository. Allow the workflow to commit `health/history.json` to `main`. Runs are serialized. The workflow retains `extension-repair-<run>-<attempt>` for 30 days, summarizes escalations and uses `gh` to create or update one draft PR per validated proposal. It checks out the source fork's default branch without persisted credentials. It runs only the static validator on candidate files. Review the diff and run isolated build and runtime checks before merging. No signing secrets belong in this workflow.
 
-## One-time setup when the GitHub account is ready
+## Setup for a new deployment
 
 1. Create an empty repo on GitHub (e.g. `manga-repo`, public).
 2. From this folder:

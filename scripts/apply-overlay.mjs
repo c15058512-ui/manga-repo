@@ -56,7 +56,11 @@ for (const [packageName, patch] of Object.entries(patches)) {
   applied.push(`${packageName} ${ext.versionCode ?? upCode} -> ${patch.versionCode}`);
 }
 
-if (!Array.isArray(index)) index.extensionList.extensions = list;
+// Android refreshes the seeded name and badge from this metadata.
+if (!Array.isArray(index)) {
+  index.name = "Manga Reader";
+  index.badgeLabel = "MR";
+}
 writeFileSync(outPath, JSON.stringify(index));
 
 console.log(`extensions: ${list.length}`);
