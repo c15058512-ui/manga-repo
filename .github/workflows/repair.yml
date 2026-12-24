@@ -1,0 +1,120 @@
+name: Repair extensions
+
+on:
+  workflow_run:
+    workflows: ["Extension health"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: write
+
+concurrency:
+  group: extension-repair-history
+  cancel-in-progress: false
+
+jobs:
+  repair:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      FORK: ${{ vars.EXTENSIONS_SOURCE_REPO || 'OWNER/extensions-source' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Select triggering report or latest successful health run
+        id: health
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.event.workflow_run.id }}
+          ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$RUN" ]]; then
+            pair=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/healthcheck.yml/runs?branch=main&status=success&per_page=1" \
+              --jq '.workflow_runs[0] | [.id, .run_attempt] | @tsv')
+            read -r RUN ATTEMPT <<< "$pair"
+          fi
+          [[ "$RUN" =~ ^[0-9]+$ && "$ATTEMPT" =~ ^[0-9]+$ ]] || { echo "No successful health run"; exit 1; }
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"
+          echo "name=extension-health-$RUN-$ATTEMPT" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.health.outputs.run }}
+          name: ${{ steps.health.outputs.name }}
+          path: ${{ runner.temp }}/health-input
+
+      - name: Check fork configuration
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$FORK" =~ ^[a-zA-Z0-9_-]+/[a-zA-Z0-9_.-]+$ && "${FORK,,}" != owner/* && "${FORK,,}" != keiyoushi/* ]] ||
+            { echo "Set EXTENSIONS_SOURCE_REPO to your fork (owner/repo)"; exit 1; }
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ env.FORK }}
+          token: ${{ secrets.EXTENSIONS_SOURCE_TOKEN }}
+          path: extension-source
+          persist-credentials: false
+
+      - name: Triage and validate Kotlin proposals in disposable copies
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_REQUEST_MAX_CENTS: ${{ vars.LLM_REQUEST_MAX_CENTS || '100' }}
+        run: |
+          node scripts/repair-worker.mjs --report "$RUNNER_TEMP/health-input/report.json" \
+            --source-dir extension-source --history health/history.json \
+            --validate-cmd "node \"$GITHUB_WORKSPACE/scripts/check-repair.mjs\"" \
+            --out health/reports/repair-report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extension-repair-${{ github.run_id }}-${{ github.run_attempt }}
+          path: health/reports/repair-report.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Summarize decisions and escalations
+        run: |
+          node --input-type=module <<'JS' >> "$GITHUB_STEP_SUMMARY"
+          import { readJson } from "./scripts/health-lib.mjs";
+          const { rows, summary } = readJson("health/reports/repair-report.json");
+          console.log("## Repair decisions\n", JSON.stringify(summary), "\n");
+          for (const row of rows.filter(r => r.status !== "skipped")) {
+            console.log("- `" + row.packageName + "` — " + row.status);
+            if (["needs_human", "failed"].includes(row.status)) {
+              console.error("::warning::Review " + row.packageName + " in the repair report");
+            }
+          }
+          JS
+      - name: Persist history on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git add -- health/history.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "Update extension repair history" -- health/history.json
+            git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
+          fi
+      - name: Create or refresh draft PRs in the source fork
+        env:
+          GH_TOKEN: ${{ secrets.EXTENSIONS_SOURCE_TOKEN }}
+        run: |
+          node scripts/repair-pr.mjs --repo "$FORK" --source-dir extension-source \
+            --report health/reports/repair-report.json

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-24T03:45:00Z",
+  "upstreamCommit": null,
+  "summary": { "total": 5, "failed": 4 },
+  "rows": [
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.en.example",
+      "versionCode": "106042",
+      "status": "http_error",
+      "structure": { "status": "ok", "errors": [] },
+      "assets": { "apk": { "status": "ok" }, "jar": { "status": "ok" } },
+      "sources": [{
+        "id": "101",
+        "language": "en",
+        "checks": {
+          "home": { "status": "ok", "code": 200, "url": "https://example.test/" },
+          "popular": {
+            "status": "http_error", "kind": "parse", "code": 200, "count": 0,
+            "fixtureId": "popular-en", "previouslyPassed": true,
+            "url": "https://example.test/popular", "error": "missing series links"
+          }
+        }
+      }]
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.fr.challenge",
+      "status": "challenge_suspected",
+      "sources": [{ "id": "102", "checks": { "home": { "status": "challenge_suspected", "code": 403 } } }]
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.all.gone",
+      "status": "http_error",
+      "sources": [{ "id": "103", "checks": { "home": { "status": "http_error", "code": 404, "url": "https://gone.test/" } } }]
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.en.broken",
+      "status": "invalid_structure",
+      "structure": { "status": "invalid_structure", "errors": ["Package missing from index"] },
+      "sources": []
+    },
+    {
+      "packageName": "eu.kanade.tachiyomi.extension.fr.healthy",
+      "status": "ok",
+      "sources": [{ "id": "104", "checks": { "home": { "status": "ok", "code": 200, "url": "https://healthy.test/" } } }]
+    }
+  ]
+}
