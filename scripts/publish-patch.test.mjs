@@ -16,9 +16,18 @@ const args = {
   index: "index.json", pkg, "version-code": "102", "version-name": "1.6.1-fix1",
   "apk-url": `${release}/example.apk`, "jar-url": `${release}/example.jar`,
   note: "Restore chapter links", date: "2026-12-23", "upstream-sha": "ab".repeat(20),
+  "release-repo": "org/repo",
 };
-const upstream = { packageName: pkg, versionCode: "100", resources: { iconUrl: "https://example.test/icon.png" } };
-const other = { packageName: "en.other", versionCode: "10" };
+const upstream = {
+  packageName: pkg, name: "Example", versionCode: "100",
+  resources: { iconUrl: "https://example.test/icon.png", apkUrl: "https://upstream.test/e.apk", jarUrl: "https://upstream.test/e.jar" },
+  sources: [{ id: "1001", name: "Example", language: "en", homeUrl: "https://example.test" }],
+};
+const other = {
+  packageName: "en.other", name: "Other", versionCode: "10",
+  resources: { apkUrl: "https://upstream.test/o.apk", jarUrl: "https://upstream.test/o.jar" },
+  sources: [{ id: "1002", name: "Other", language: "en", homeUrl: "https://other.test" }],
+};
 const initial = { _comment: "keep me", patches: { "en.other": { versionCode: 11, note: "other patch" } } };
 
 function fixture(t, index = [upstream, other], patches = initial) {
@@ -37,7 +46,12 @@ test("mirror refresh keeps the Manga Reader label and preserves upstream trust a
     contact: { website: "https://example.test" }, extensionList: { extensions: [upstream] } };
   const { cwd } = fixture(t, index, { patches: {} });
   execFileSync(process.execPath, [overlay, "--index", "index.json", "--patches", "patches.json"], { cwd });
-  assert.deepEqual(readJson(join(cwd, "index.json")), { ...index, name: "Manga Reader", badgeLabel: "MR" });
+  const refreshed = readJson(join(cwd, "index.json"));
+  assert.equal(refreshed.name, "Manga Reader");
+  assert.equal(refreshed.badgeLabel, "MR");
+  assert.equal(refreshed.signingKey, index.signingKey);
+  assert.equal(refreshed.contact.website, "https://github.com/c15058512-ui/manga-repo");
+  assert.deepEqual(refreshed.extensionList.extensions, [upstream]);
 });
 
 test("stage a candidate without touching the original files and apply it through the mirror CLI", t => {
@@ -56,7 +70,7 @@ test("stage a candidate without touching the original files and apply it through
   assert.deepEqual(readJson(join(cwd, "index.json")), index);
   const [patched, existing] = extensions(readJson(join(cwd, "snapshot.json")));
   assert.deepEqual(patched, {
-    ...upstream, versionCode: "102", versionName: args["version-name"], patchedByUs: true, patchNote: args.note,
+    ...upstream, versionCode: "102", versionName: args["version-name"], patchedByUs: true,
     resources: { ...upstream.resources, apkUrl: args["apk-url"], jarUrl: args["jar-url"] },
   });
   assert.equal(existing.versionCode, "11");
@@ -76,11 +90,11 @@ test("enforce both version floors and a new release, including when updating in 
   run({
     "version-code": "103", "version-name": "1.6.1-fix2",
     "apk-url": `${release}b/example.apk`, "jar-url": `${release}b/example.jar`,
-    date: undefined, "upstream-sha": undefined,
+    date: undefined,
   });
   const updated = readJson(join(cwd, "patches.json")).patches[pkg];
   assert.equal(updated.versionCode, 103);
-  assert.equal(updated.upstreamSha, undefined);
+  assert.equal(updated.upstreamSha, args["upstream-sha"]);
   assert.match(updated.date, /^\d{4}-\d{2}-\d{2}$/);
   assert.deepEqual(readdirSync(cwd).sort(), ["index.json", "patches.json"]);
 });
@@ -91,9 +105,10 @@ test("refuse invalid release URLs or metadata without changing either file", t =
     { "apk-url": "bad" }, { "jar-url": args["apk-url"] }, { "jar-url": `${release}b/example.jar` },
     { "apk-url": `${release}/example.apk?token=secret` }, { "jar-url": args["jar-url"].replace("https:", "http:") },
     { "apk-url": args["apk-url"].replace("github.com", "github.com.example") },
+    { "release-repo": "other/repo" }, { "upstream-sha": undefined },
     { pkg: "en.missing" }, { date: "2026-02-31" }, { "upstream-sha": "bad" }, { out: join(cwd, "index.json") },
   ]) {
-    assert.throws(() => run(overrides), /Invalid|Expected|same GitHub release|Cannot overwrite/, JSON.stringify(overrides));
+    assert.throws(() => run(overrides), /Invalid|Expected|same GitHub release|Cannot overwrite|Usage:/, JSON.stringify(overrides));
   }
   assert.equal(readFileSync(join(cwd, "patches.json"), "utf8"), JSON.stringify(initial));
   assert.deepEqual(readJson(join(cwd, "index.json")), [upstream, other]);

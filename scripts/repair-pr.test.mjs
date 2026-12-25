@@ -30,6 +30,7 @@ function fork() {
       case "GET /git/commits/" + state.revision: return { tree: { sha: "original" } };
       case "GET /git/matching-refs/heads/" + branch: return state.refs;
       case "GET /pulls?state=open&head=reader%3Arepair%2F" + packageName: return state.pulls;
+      case "GET /pulls?state=closed&head=reader%3Arepair%2F" + packageName + "&per_page=5": return state.closed ?? [];
       case "GET /git/commits/" + state.refs[0]?.object.sha: return state.commits.at(-1);
       case "POST /git/trees":
         state.trees.push(body);
@@ -92,6 +93,13 @@ test("PR helper rejects human changes and promoted PRs", () => {
   f.pulls[0].draft = false;
   assert.throws(() => f.publish(report("li.series")), /promoted/);
   assert.equal(f.trees.length, 1);
+});
+
+test("PR helper refuses to reopen a closed repair proposal", () => {
+  const f = fork();
+  f.closed = [{ merged_at: null, head: { sha: "old" }, body: "<!-- manga-reader:repair-tree:first -->" }];
+  assert.throws(() => f.publish(report()), /closed repair proposal/);
+  assert.equal(f.pulls.length, 0);
 });
 
 test("PR helper never contacts GitHub for mock, dry, stale, invalid or unvalidated proposals", () => {

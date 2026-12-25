@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import http from "node:http";
 import https from "node:https";
 import { BlockList, isIP } from "node:net";
+import { createBrotliDecompress, createGunzip, createInflate } from "node:zlib";
 
 export const readJson = path => JSON.parse(readFileSync(path, "utf8").replace(/^\uFEFF/, ""));
 
@@ -34,7 +35,7 @@ for (const [address, prefix] of [["0.0.0.0", 8], ["10.0.0.0", 8], ["100.64.0.0",
 const globalV6 = new BlockList();
 globalV6.addSubnet("2000::", 3, "ipv6");
 
-function privateAddress(address) {
+export function privateAddress(address) {
   if (isIP(address) === 6) return !globalV6.check(address, "ipv6") || /^2002:|^2001:0*:/i.test(address);
   return isIP(address) === 4 && blocked.check(address);
 }
@@ -44,7 +45,7 @@ export function localOnly(url) {
   return /(^|\.)(localhost|local)$/i.test(host) || privateAddress(host);
 }
 
-function publicLookup(host, options, callback) {
+export function publicLookup(host, options, callback) {
   lookup(host, { ...options, all: true }, (error, addresses) => {
     if (error) return callback(error);
     const allowed = addresses.filter(a => !privateAddress(a.address));
@@ -55,9 +56,28 @@ function publicLookup(host, options, callback) {
 }
 
 const headers = {
-  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 MangaReaderHealth/1.0",
-  "Accept-Encoding": "identity",
+  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+  "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+  "Accept-Language": "fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7",
+  "Accept-Encoding": "gzip, deflate, br",
 };
+
+function decodeStream(res) {
+  const encoding = String(res.headers?.["content-encoding"] ?? "").split(",")[0].trim().toLowerCase();
+  if (encoding === "gzip" || encoding === "x-gzip") return res.pipe(createGunzip());
+  if (encoding === "deflate") return res.pipe(createInflate());
+  if (encoding === "br") return res.pipe(createBrotliDecompress());
+  return res;
+}
+
+function parseRetryAfter(value) {
+  if (value == null) return undefined;
+  const raw = String(value).trim();
+  if (/^\d+$/.test(raw)) return Number(raw);
+  const ms = Date.parse(raw);
+  if (Number.isFinite(ms)) return Math.max(0, Math.ceil((ms - Date.now()) / 1000));
+  return undefined;
+}
 
 // One deadline covers DNS, redirects, any HEAD fallback, and the response body.
 export async function request(url, signal, { method = "GET", maxBytes = 0, range = false, origin } = {}) {
@@ -66,47 +86,76 @@ export async function request(url, signal, { method = "GET", maxBytes = 0, range
       throw new Error("Unsupported or non-public destination");
     }
     const client = url.protocol === "https:" ? https : http;
+    const reqHeaders = range ? { ...headers, Range: "bytes=0-0", "Accept-Encoding": "identity" }
+      : method === "HEAD" ? { ...headers, "Accept-Encoding": "identity" } : headers;
     const res = await new Promise((resolve, reject) => {
       const req = client.request(url, {
         method, signal, lookup: publicLookup,
-        headers: range ? { ...headers, Range: "bytes=0-0" } : headers,
+        headers: reqHeaders,
       }, resolve);
       req.on("error", reject);
       req.end();
     });
     const code = res.statusCode;
-    if ([301, 302, 303, 307, 308].includes(code) && res.headers.location) {
+    const resHeaders = res.headers ?? {};
+    if ([301, 302, 303, 307, 308].includes(code) && resHeaders.location) {
       res.destroy();
-      url = parseUrl(new URL(res.headers.location, url));
+      url = parseUrl(new URL(resHeaders.location, url));
       continue;
     }
     const chunks = [];
     let size = 0;
     if (maxBytes) {
-      for await (const chunk of res) {
-        const part = chunk.subarray(0, maxBytes - size);
-        chunks.push(part);
-        size += part.length;
-        if (size === maxBytes) break;
+      const stream = decodeStream(res);
+      try {
+        for await (const chunk of stream) {
+          const part = chunk.subarray(0, maxBytes - size);
+          chunks.push(part);
+          size += part.length;
+          if (size === maxBytes) break;
+        }
+      } finally {
+        if (stream !== res) stream.destroy();
+        res.destroy();
       }
     } else if (method === "HEAD") res.resume();
     else res.destroy(); // A server may ignore Range and return the entire APK.
-    return { code, url, size, body: Buffer.concat(chunks).toString("utf8") };
+    return { code, url, size, headers: resHeaders, body: Buffer.concat(chunks).toString("utf8") };
   }
   throw new Error("Too many redirects");
 }
 
-const challengeMarkers = [
+const strongChallengeMarkers = [
   /just a moment\s*(?:\.{3}|…|<|$)|cf[-_]chl|\/cdn-cgi\/challenge-platform|cloudflare (?:ray id|challenge)|ddos[- ]guard/i,
   /checking your browser|verify (?:that )?you are human|(?:complete|solve|enter) (?:the |a )?captcha|captcha (?:required|verification|challenge)/i,
-  /<title[^>]*>[^<]*(?:captcha|cloudflare)|attention required!\s*\|\s*cloudflare|(?:g-recaptcha|h-captcha|cf-turnstile)\b/i,
+  /<title[^>]*>[^<]*(?:captcha|cloudflare)|attention required!\s*\|\s*cloudflare/i,
 ];
+const widgetMarkers = /(?:g-recaptcha|h-captcha|cf-turnstile)\b/i;
 const parkedMarkers = /(?:domain(?: name)?|website) (?:is |may be )?(?:available )?for sale|buy this domain|this domain (?:has expired|is parked)|sedoparking\.com|domain parking/i;
 
-export function classifyHome(code, body = "") {
-  if (code === 403 || code === 503 || challengeMarkers.some(marker => marker.test(body))) {
-    return "challenge_suspected";
+function hasChallengeHeaders(resHeaders = {}) {
+  const cfMitigated = String(resHeaders["cf-mitigated"] ?? "").toLowerCase();
+  const wafAction = resHeaders["x-amzn-waf-action"];
+  const server = String(resHeaders.server ?? "");
+  return cfMitigated === "challenge" || Boolean(wafAction) || /cloudflare|ddos-guard/i.test(server);
+}
+
+function matchesChallengeBody(body) {
+  if (strongChallengeMarkers.some(marker => marker.test(body))) return true;
+  // Embedded comment/login captchas appear on healthy full-size pages.
+  return widgetMarkers.test(body) && body.length < 16384 && !/<(?:main|article|nav)\b/i.test(body);
+}
+
+export function classifyHome(code, body = "", resHeaders = {}) {
+  const cfMitigated = String(resHeaders["cf-mitigated"] ?? "").toLowerCase();
+  const wafAction = resHeaders["x-amzn-waf-action"];
+  if (cfMitigated === "challenge" || Boolean(wafAction)) return "challenge_suspected";
+  if (code === 202 && body.trim().length < 128) return "challenge_suspected";
+  if (code === 403) return "challenge_suspected";
+  if (code === 503) {
+    return hasChallengeHeaders(resHeaders) || matchesChallengeBody(body) ? "challenge_suspected" : "http_error";
   }
+  if (matchesChallengeBody(body)) return "challenge_suspected";
   if (code < 200 || code >= 300) return "http_error";
   if (body.trim().length < 128 || parkedMarkers.test(body)) {
     return "parked_or_empty";
@@ -136,7 +185,7 @@ export async function probe(value, kind, timeoutMs, { evidence = false, origin }
     let response;
     if (home) {
       response = await request(url, signal, { maxBytes: evidence ? 256 * 1024 : 64 * 1024, origin });
-      result.status = classifyHome(response.code, response.body);
+      result.status = classifyHome(response.code, response.body, response.headers);
       result.sampleBytes = response.size;
       if (evidence) result.body = response.body;
     } else {
@@ -147,9 +196,19 @@ export async function probe(value, kind, timeoutMs, { evidence = false, origin }
         result.method = "GET";
         response = await request(url, signal, { range: true });
       }
-      result.status = response.code === 200 || (result.headCode && response.code === 206) ? "ok" : "dead_link";
+      if (response.code === 200 || (result.headCode && response.code === 206)) {
+        result.status = "ok";
+      } else if (response.code === 429 || response.code === 503) {
+        result.status = "http_error";
+      } else {
+        result.status = "dead_link";
+      }
     }
     result.code = response.code;
+    if (response.code === 429 || response.code === 503) {
+      const retryAfter = parseRetryAfter(response.headers?.["retry-after"]);
+      if (retryAfter !== undefined) result.retryAfter = retryAfter;
+    }
     if (displayUrl(response.url) !== result.url) result.finalUrl = displayUrl(response.url);
     signal.throwIfAborted();
     return result;

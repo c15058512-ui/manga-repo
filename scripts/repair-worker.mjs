@@ -8,8 +8,8 @@ import { dirname, join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 import { readJson } from "./health-lib.mjs";
-import { parseProposal, readSources, validateProposal } from "./repair-edits.mjs";
-import { collectEvidence, completion, endpoint } from "./repair-provider.mjs";
+import { parseProposal, readSources, readThemeContext, validateProposal } from "./repair-edits.mjs";
+import { collectEvidence, completionWithUsage, endpoint } from "./repair-provider.mjs";
 import { ATTEMPT_LIMIT, flagChallenge, NIGHTLY_LIMIT, triage } from "./repair-triage.mjs";
 
 function writeJson(file, data) {
@@ -91,8 +91,10 @@ export async function runWorker(argv) {
   const at = new Date(report.generatedAt).toISOString();
   const date = at.slice(0, 10);
   const today = mock ? date : new Date().toISOString().slice(0, 10);
-  const reserve = mock ? 0 : Number(process.env.LLM_REQUEST_MAX_CENTS ?? 100);
+  const rawReserve = (process.env.LLM_REQUEST_MAX_CENTS ?? "").trim() || "100";
+  const reserve = mock ? 0 : Number(rawReserve);
   if (!mock && (!count(reserve) || !reserve)) throw new Error("Invalid LLM_REQUEST_MAX_CENTS");
+  if (!mock && reserve > 500) throw new Error("LLM_REQUEST_MAX_CENTS cannot exceed nightly budget (500)");
   const prior = Object.values(history);
   let remaining = NIGHTLY_LIMIT - prior.filter(e => e.lastAttemptDate === date || e.chargedOn === today).length;
   let budget = 500 - prior.reduce((n, e) => n + (e.chargedOn === today ? e.reservedCents ?? 0 : 0), 0);
@@ -107,9 +109,21 @@ export async function runWorker(argv) {
     if (dryRun && !mock) return ["skipped", "Dry run, eligible for evidence collection"];
     if (considered >= Math.min(args.max, NIGHTLY_LIMIT) || remaining <= 0 ||
         budget < reserve || entry.chargedOn === today) return ["skipped", "Run or nightly budget reached"];
-    considered++;
     const url = mock ? null : endpoint(process.env);
-    const files = sourceDir ? readSources(sourceDir, packageName) : [];
+    let files = [];
+    let themeContext = [];
+    if (sourceDir) {
+      try {
+        files = readSources(sourceDir, packageName);
+        themeContext = readThemeContext(sourceDir, files);
+      } catch (error) {
+        if (error?.code === "ENOENT") {
+          state.flag = "needs-review";
+          return ["needs_human", "Extension source directory not found"];
+        }
+        throw error;
+      }
+    }
     const evidence = await collectEvidence(candidate, mock);
     result.evidence = evidence;
     if (!dryRun) writeJson(join(evidenceDir, packageName, "repair.json"), { at, candidate, evidence });
@@ -118,6 +132,8 @@ export async function runWorker(argv) {
       return ["flagged_challenge", "Challenge while collecting evidence"];
     }
     if (evidence.status !== "ok") return ["skipped", "Evidence unavailable or unreachable"];
+    // Only count actionable evidence-backed candidates toward the nightly cap.
+    considered++;
     entry.lastAttemptDate = date;
     entry.chargedOn = today;
     entry.reservedCents = reserve;
@@ -127,7 +143,10 @@ export async function runWorker(argv) {
     budget -= reserve;
     attempts++;
     try {
-      const value = await completion(url, packageName, candidate, evidence, files, entry.patchSummary);
+      const { value, usage } = await completionWithUsage(
+        url, packageName, candidate, evidence, files, entry.patchSummary, themeContext,
+      );
+      if (usage) result.usage = usage;
       if (object(value) && Object.keys(value).length === 2 && typeof value.summary === "string" &&
           Array.isArray(value.edits) && value.edits.length === 0) {
         state.flag = "needs-review";

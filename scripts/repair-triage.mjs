@@ -5,7 +5,7 @@ export const NIGHTLY_LIMIT = 5;
 export const ATTEMPT_LIMIT = 2;
 const runtime = ["popular", "search", "details", "chapters", "pages", "image"];
 const challenged = c => ["challenge_suspected", "challenge"].includes(c.status) ||
-  c.kind === "challenge" || [403, 503].includes(c.code);
+  c.kind === "challenge" || c.code === 403;
 const failed = c => !["ok", "skipped"].includes(c.status);
 
 function publicUrl(value) {
@@ -22,6 +22,8 @@ function markFailure(state, date) {
 export function flagChallenge(state, date) {
   state.flag = state.challengeDate && state.challengeDate !== date ? "needs-browser" : "challenge";
   state.challengeDate = date;
+  state.clearNights = 0;
+  delete state.lastClearDate;
   markFailure(state, date);
 }
 
@@ -41,13 +43,23 @@ function observeSource(source, state, date) {
   state.failedSteps = [...pending];
   if (!failures.length) {
     if (checks.home?.status === "ok" && !pending.size && entries.every(([, c]) => c.status === "ok")) {
-      Object.assign(state, { flag: "none", consecutiveFailedNights: 0, attempts: 0, deadNights: 0 });
+      if (state.flag === "needs-browser") {
+        if (state.lastClearDate !== date) state.clearNights = (state.clearNights ?? 0) + 1;
+        state.lastClearDate = date;
+        if (state.clearNights < 2) {
+          return { deferred: "Await second healthy night to clear needs-browser" };
+        }
+      }
+      Object.assign(state, { flag: "none", consecutiveFailedNights: 0, attempts: 0, deadNights: 0, clearNights: 0 });
       delete state.challengeDate;
+      delete state.lastClearDate;
       delete state.pendingReview;
     }
     return {};
   }
 
+  state.clearNights = 0;
+  delete state.lastClearDate;
   if (state.lastFailureDate !== date) state.consecutiveFailedNights++;
   markFailure(state, date);
   if (failures.some(([, c]) => challenged(c))) {
@@ -130,19 +142,24 @@ export function triage(row, entry, at) {
     signals.push(observeSource(source, state, date));
   }
   if (row.status !== "ok" || maintenance || signals.some(s => Object.keys(s).length)) markFailure(entry, date);
-  else if (ids.size && Object.entries(entry.sources).every(([id, s]) =>
-    ids.has(id) && !s.failedSteps?.length && !s.consecutiveFailedNights && s.flag === "none")) entry.attempts = 0;
+  else if (ids.size && [...ids].every(id => {
+    const s = entry.sources[id];
+    return !s.failedSteps?.length && !s.consecutiveFailedNights && s.flag === "none";
+  })) entry.attempts = 0;
 
   if (row.status === "challenge_suspected" || signals.some(s => s.challenge)) {
     return result("flagged_challenge", maintenance ? "Challenge and catalogue failure" : "Browser flow required");
   }
   if (maintenance) return result("needs_human", "Inspect catalogue, watchlist or release assets");
+  // Check actionable candidates before reporting human escalation from an already-flagged sibling source.
+  const candidate = signals.find(s => s.candidate)?.candidate;
+  if (candidate) {
+    if (Object.values(entry.sources).some(s => s.pendingReview)) return result("skipped", "Proposal awaiting review");
+    if (entry.attempts >= ATTEMPT_LIMIT) return result("needs_human", "Package attempt limit reached");
+    if (entry.lastAttemptDate === date) return result("skipped", "Already attempted this night");
+    return { candidate };
+  }
   const human = signals.find(s => s.human);
   if (human) return result("needs_human", human.human);
-  const candidate = signals.find(s => s.candidate)?.candidate;
-  if (!candidate) return result("skipped", signals.find(s => s.deferred)?.deferred ?? "No actionable failure");
-  if (Object.values(entry.sources).some(s => s.pendingReview)) return result("skipped", "Proposal awaiting review");
-  if (entry.attempts >= ATTEMPT_LIMIT) return result("needs_human", "Package attempt limit reached");
-  if (entry.lastAttemptDate === date) return result("skipped", "Already attempted this night");
-  return { candidate };
+  return result("skipped", signals.find(s => s.deferred)?.deferred ?? "No actionable failure");
 }

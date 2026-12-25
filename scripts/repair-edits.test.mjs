@@ -57,10 +57,10 @@ test("reject symlinked module ancestors and omit linked directories from copies"
     `node -e "process.exit(Number(require('fs').existsSync('src/en/example/src/link')))"`).status, "passed");
 });
 
-test("strict proposals only permit full content or hunks on allowed paths", () => {
+test("strict proposals only permit hunks on allowed paths (no full-file content)", () => {
   assert.deepEqual(parseProposal(proposal, pkg), proposal);
   const full = { ...proposal, edits: [{ path, content: "class Example" }] };
-  assert.deepEqual(changedFiles(parseProposal(full, pkg, files), files), full.edits);
+  assert.throws(() => parseProposal(full, pkg, files), /hunks|full-file/);
   for (const value of [
     null, {}, { ...proposal, summary: "" }, { ...proposal, cmd: "false" }, { ...proposal, edits: [] },
     ...[null, { path, content }, { path, content: " " }, { path, hunks: [] }, { path, hunks: [null] },

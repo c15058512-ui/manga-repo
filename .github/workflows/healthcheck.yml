@@ -18,10 +18,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
       - name: Probe published catalogue
@@ -29,20 +29,33 @@ jobs:
           INDEX_URL: ${{ vars.HEALTH_INDEX_URL || format('https://raw.githubusercontent.com/{0}/repo/index.json', github.repository) }}
         run: |
           node scripts/healthcheck.mjs --index-url "$INDEX_URL" \
-            --watchlist watchlist.fr-en.json --concurrency 16 --out health/reports/report.json
+            --watchlist watchlist.fr-en.json --languages en,fr,all --concurrency 16 --out health/reports/report.json
       - name: Save report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: extension-health-${{ github.run_id }}-${{ github.run_attempt }}
           path: health/reports/report.json
           if-no-files-found: error
           retention-days: 30
       - name: Summarize and update tracking issue
-        uses: actions/github-script@v7
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
         with:
           script: |
             const { summary, generatedAt, upstreamCommit, rows } = require('./health/reports/report.json');
             const run = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const reasonFor = row => {
+              if (row.structure?.errors?.length) return row.structure.errors[0];
+              for (const key of ['apk', 'jar']) {
+                const a = row.assets?.[key];
+                if (a && a.status !== 'ok') return `${key}:${a.code ?? a.error ?? a.status}`;
+              }
+              for (const s of row.sources ?? []) {
+                for (const [k, c] of Object.entries(s.checks ?? {})) {
+                  if (!['ok', 'skipped'].includes(c.status)) return `${s.language}/${k}:${c.code ?? c.error ?? c.status}`;
+                }
+              }
+              return row.status;
+            };
             const lines = [
               `Checked ${summary.total} extensions (${summary.sources} sources) at ${generatedAt}.`,
               `Upstream: ${upstreamCommit ?? 'unknown'}. [Run and JSON artifact](${run})`,
@@ -54,23 +67,37 @@ jobs:
             for (const status of Object.keys(summary.byStatus)) {
               if (status === 'ok' || !summary.byStatus[status]) continue;
               lines.push('', `### ${status}`);
-              for (const row of rows.filter(r => r.status === status)) lines.push(`- \`${row.packageName}\``);
+              for (const row of rows.filter(r => r.status === status)) {
+                lines.push(`- \`${row.packageName}\` — ${String(reasonFor(row)).replace(/[\r\n]/g, ' ').slice(0, 120)}`);
+              }
             }
             const report = lines.join('\n');
             await core.summary.addRaw(report).write();
-            if (!summary.failed) return;
 
             const marker = '<!-- manga-reader:extension-health:v1 -->';
             const title = 'Nightly extension health: failing packages';
-            const body = marker + '\n' + (report.length <= 64000 ? report :
-              report.slice(0, report.lastIndexOf('\n', 64000)) + '\n\nSee the run summary for the full list.');
+            let existing = null;
             for await (const { data } of github.paginate.iterator(github.rest.issues.listForRepo, {
               ...context.repo, state: 'open', creator: 'github-actions[bot]', per_page: 100,
             })) {
-              const existing = data.find(i => !i.pull_request && i.body?.startsWith(marker));
+              existing = data.find(i => !i.pull_request && i.body?.startsWith(marker)) ?? null;
+              if (existing) break;
+            }
+            if (!summary.failed) {
               if (existing) {
-                await github.rest.issues.update({ ...context.repo, issue_number: existing.number, title, body });
-                return;
+                await github.rest.issues.createComment({
+                  ...context.repo, issue_number: existing.number,
+                  body: `All ${summary.total} watched extensions passed at ${generatedAt}. Closing tracker.\n\n[Run](${run})`,
+                });
+                await github.rest.issues.update({ ...context.repo, issue_number: existing.number, state: 'closed' });
               }
+              return;
+            }
+            const cut = report.lastIndexOf('\n', 64000);
+            const body = marker + '\n' + (report.length <= 64000 ? report :
+              report.slice(0, cut > 0 ? cut : 64000) + '\n\nSee the run summary for the full list.');
+            if (existing) {
+              await github.rest.issues.update({ ...context.repo, issue_number: existing.number, title, body });
+              return;
             }
             await github.rest.issues.create({ ...context.repo, title, body });

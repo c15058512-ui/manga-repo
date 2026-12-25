@@ -30,7 +30,8 @@ function upsert({ api, owner, base, revision, baseTree, run }, { packageName, ch
   const ref = `refs/heads/${branch}`;
   const refs = api("GET", `/git/matching-refs/heads/${branch}`);
   const head = refs.find(r => r.ref === ref)?.object.sha;
-  const [pr] = api("GET", `/pulls?state=open&head=${encodeURIComponent(owner + ":" + branch)}`);
+  const encodedHead = encodeURIComponent(owner + ":" + branch);
+  const [pr] = api("GET", `/pulls?state=open&head=${encodedHead}`);
   if (pr && (!pr.draft || pr.head.sha !== head || pr.base.ref !== base)) {
     throw new Error("Draft was promoted or changed, review manually");
   }
@@ -45,6 +46,15 @@ function upsert({ api, owner, base, revision, baseTree, run }, { packageName, ch
     base_tree: baseTree,
     tree: changes.map(file => ({ ...file, mode: "100644", type: "blob" })),
   });
+  if (!pr) {
+    const closed = api("GET", `/pulls?state=closed&head=${encodedHead}&per_page=5`);
+    const rejected = Array.isArray(closed) && closed.some(c =>
+      !c.merged_at && (c.head?.sha === head || c.body?.includes(`tree:${tree}`)),
+    );
+    if (rejected) {
+      throw new Error("Refusing to reopen a closed repair proposal");
+    }
+  }
   const title = `Repair ${packageName}`;
   if (tree !== previous?.tree.sha || oldBase !== revision) {
     const parents = head ? [head] : [revision];
@@ -61,6 +71,7 @@ function upsert({ api, owner, base, revision, baseTree, run }, { packageName, ch
   const body = [
     "Automated proposal. Review the Kotlin diff, rebuild both formats and verify the failing fixture and regressions before release.",
     run && `Initial repair report in ${run}`,
+    `<!-- manga-reader:repair-tree:${tree} -->`,
   ].filter(Boolean).join("\n\n");
   return api("POST", "/pulls", { title, body, base, head: branch, draft: true }).html_url;
 }

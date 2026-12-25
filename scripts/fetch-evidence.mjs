@@ -13,7 +13,45 @@ function label(fragment = "") {
     .replace(/\s+/g, " ").trim().slice(0, 120);
 }
 
+function extractJsonEvidence(body) {
+  let parsed;
+  try {
+    parsed = JSON.parse(body);
+  } catch {
+    return null;
+  }
+  const entries = [];
+  function describe(value, path) {
+    if (entries.length >= 20) return;
+    if (Array.isArray(value)) {
+      entries.push({ selector: path || "$", count: value.length });
+      if (value.length && value[0] && typeof value[0] === "object" && !Array.isArray(value[0])) {
+        const keys = Object.keys(value[0]).slice(0, 8).map(k => k.slice(0, 32));
+        entries.push({ selector: `${path || "$"}[0]{${keys.join(",")}}`, count: keys.length });
+      }
+    } else if (value && typeof value === "object") {
+      for (const key of Object.keys(value).slice(0, 10)) {
+        const safe = key.slice(0, 32);
+        const child = path ? `${path}.${safe}` : safe;
+        if (Array.isArray(value[key]) || (value[key] && typeof value[key] === "object")) {
+          describe(value[key], child);
+        } else {
+          entries.push({ selector: child, count: 1 });
+        }
+        if (entries.length >= 20) break;
+      }
+    }
+  }
+  describe(parsed, "");
+  return { title: "JSON response", candidateLists: entries.slice(0, 20), links: [], browse: null };
+}
+
 export function extractEvidence(body, base) {
+  const trimmed = String(body ?? "").trim();
+  if (trimmed.startsWith("{") || trimmed.startsWith("[")) {
+    const jsonOutline = extractJsonEvidence(trimmed);
+    if (jsonOutline) return jsonOutline;
+  }
   const html = body.replace(/<!--[\s\S]*?(?:-->|$)|<(script|style|form|iframe|noscript|svg|template)\b[^>]*>[\s\S]*?(?:<\/\1\s*>|$)/gi, " ");
   const title = label(html.match(/<title\b[^>]*>([^<]{0,512})/i)?.[1]);
   const counts = new Map();
@@ -21,7 +59,7 @@ export function extractEvidence(body, base) {
   let browse = null;
   for (const tag of html.matchAll(/<(article|section|div|ul|ol|li|a|h[1-4])\b([^<>]{0,2048})>/gi)) {
     const [, name, attrs] = tag;
-    const classes = attrs.match(/\sclass\s*=\s*["']([\w -]{1,160})["']/i)?.[1].trim().split(/\s+/) ?? [];
+    const classes = attrs.match(/\sclass\s*=\s*["']([\w\s:/\[\].-]{1,200})["']/i)?.[1].trim().split(/\s+/) ?? [];
     const selector = [name.toLowerCase(), ...classes.filter(c => c && c.length < 32).slice(0, 3)].join(".");
     counts.set(selector, (counts.get(selector) ?? 0) + 1);
     if (name.toLowerCase() !== "a" || !base) continue;

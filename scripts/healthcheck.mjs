@@ -33,7 +33,13 @@ const text = value => typeof value === "string" && value.trim().length > 0;
 const validUrl = (value, home = false) => text(value) &&
   (home ? ["http:", "https:", "smb:"] : ["http:", "https:"]).includes(parseUrl(value)?.protocol);
 
-export function selectWatched(index, watchlist, { only, limit } = {}) {
+function filterSourcesByLanguage(sources, languages) {
+  if (!languages?.size) return sources;
+  const matched = sources.filter(s => languages.has(String(s?.language ?? "").toLowerCase()));
+  return matched.length ? matched : sources;
+}
+
+export function selectWatched(index, watchlist, { only, limit, languages } = {}) {
   const list = extensions(index);
   const byName = new Map(list.map(e => [e?.packageName, e]));
   const packages = counts(list.map(e => e?.packageName));
@@ -43,6 +49,7 @@ export function selectWatched(index, watchlist, { only, limit } = {}) {
   const names = new Set(entries.map(e => typeof e === "string" ? e : e?.packageName));
   if ([...names].some(n => !text(n) || !/^[\w.]+$/.test(n))) throw new Error("Invalid watchlist packageName");
   if (only && !names.has(only)) throw new Error("--only package is not on the watchlist");
+  const langSet = languages?.length ? new Set(languages.map(l => l.trim().toLowerCase()).filter(Boolean)) : null;
   return (only ? [only] : [...names]).slice(0, limit).map(packageName => {
     const ext = byName.get(packageName);
     const errors = [];
@@ -56,8 +63,9 @@ export function selectWatched(index, watchlist, { only, limit } = {}) {
       for (const key of ["apkUrl", "jarUrl"]) {
         if (!validUrl(ext.resources?.[key])) errors.push(`Missing or invalid resources.${key}`);
       }
-      if (!sourcesOf(ext).length) errors.push("Missing or empty sources");
-      sourcesOf(ext).forEach((s, i) => {
+      const allSources = sourcesOf(ext);
+      if (!allSources.length) errors.push("Missing or empty sources");
+      allSources.forEach((s, i) => {
         if (!s?.id) errors.push(`sources[${i}]: missing id`);
         else if (ids.get(String(s.id)) > 1) errors.push(`sources[${i}]: duplicate id`);
         if (!text(s?.name)) errors.push(`sources[${i}]: missing name`);
@@ -65,12 +73,77 @@ export function selectWatched(index, watchlist, { only, limit } = {}) {
         if (!validUrl(s?.homeUrl, true)) errors.push(`sources[${i}]: missing or invalid homeUrl`);
       });
     }
-    return { packageName, ext, structure: { status: errors.length ? "invalid_structure" : "ok", errors } };
+    return {
+      packageName,
+      ext,
+      selectedSources: filterSourcesByLanguage(sourcesOf(ext), langSet),
+      structure: { status: errors.length ? "invalid_structure" : "ok", errors },
+    };
   });
 }
 
-export async function checkWatched(targets, { concurrency = 8, timeoutMs = 15000 } = {}) {
-  // Limit individual requests, not extensions (one package can have dozens of languages).
+function mapEngineStep(stepName, stepData, failure) {
+  if (!stepData) return null;
+  if (stepData.ok) {
+    return {
+      status: "ok",
+      runtime: "engine-node",
+      ...(stepData.count !== undefined ? { count: stepData.count } : {}),
+      ...(stepData.status !== undefined ? { code: stepData.status } : {}),
+      ...(stepData.bytes !== undefined ? { bytes: stepData.bytes } : {}),
+      ...(stepData.contentType ? { contentType: stepData.contentType } : {}),
+    };
+  }
+  const kind = failure?.kind ?? "http";
+  const status = kind === "challenge" ? "challenge_suspected"
+    : kind === "http" && /timed? ?out/i.test(failure?.message ?? "") ? "timeout"
+      : "http_error";
+  return {
+    status,
+    kind: kind === "structure" ? "parse" : kind,
+    runtime: "engine-node",
+    ...(failure?.status !== undefined ? { code: failure.status } : {}),
+    ...(failure?.message ? { error: String(failure.message).slice(0, 200) } : {}),
+  };
+}
+
+export function mergeEngineSmoke(rows, smokeReport) {
+  if (!Array.isArray(smokeReport?.sources)) return rows;
+  const byMihonId = new Map();
+  const byPkgLang = new Map();
+  for (const s of smokeReport.sources) {
+    if (s.mihonId) byMihonId.set(String(s.mihonId), s);
+    if (s.packageName && s.language) byPkgLang.set(`${s.packageName}:${s.language}`, s);
+  }
+  const stepMap = {
+    popular: "popular",
+    latest: "latest",
+    search: "search",
+    series: "details",
+    pages: "pages",
+    image: "image",
+  };
+  for (const row of rows) {
+    for (const source of row.sources) {
+      const smoke = (source.id != null && byMihonId.get(String(source.id)))
+        ?? byPkgLang.get(`${row.packageName}:${source.language}`);
+      if (!smoke?.steps) continue;
+      for (const [engineKey, reportKey] of Object.entries(stepMap)) {
+        const stepData = smoke.steps[engineKey];
+        if (!stepData) continue;
+        const failure = (smoke.failures ?? []).find(f => f.step === engineKey);
+        const mapped = mapEngineStep(reportKey, stepData, failure);
+        if (mapped) source.checks[reportKey] = mapped;
+      }
+      source.runtime = "engine-node";
+    }
+    row.status = aggregate(row);
+  }
+  return rows;
+}
+
+export async function checkWatched(targets, { concurrency = 8, timeoutMs = 15000, perHostMax = 2 } = {}) {
+  // Limit individual requests globally AND per hostname so shared hosts/CDNs aren't hammered.
   const cache = new Map();
   const jobs = [];
   function schedule(value, kind) {
@@ -80,26 +153,60 @@ export async function checkWatched(targets, { concurrency = 8, timeoutMs = 15000
     if (!cache.has(key)) {
       const result = {};
       cache.set(key, result);
-      jobs.push(async () => Object.assign(result, await probe(value, kind, timeoutMs)));
+      jobs.push({
+        host: url?.hostname?.toLowerCase() ?? "",
+        run: async () => Object.assign(result, await probe(value, kind, timeoutMs)),
+      });
     }
     return cache.get(key);
   }
-  const rows = targets.map(({ packageName, ext, structure }) => ({
+  const rows = targets.map(({ packageName, ext, selectedSources, structure }) => ({
     packageName, versionName: ext?.versionName, versionCode: ext?.versionCode, structure,
     assets: {
       apk: schedule(ext?.resources?.apkUrl, "asset"),
       jar: schedule(ext?.resources?.jarUrl, "asset"),
       icon: schedule(ext?.resources?.iconUrl, "asset"),
     },
-    sources: sourcesOf(ext).map(s => ({
+    sources: (selectedSources ?? sourcesOf(ext)).map(s => ({
       id: s?.id, name: s?.name, language: s?.language,
       checks: { home: schedule(s?.homeUrl, "home") },
     })),
   }));
-  let next = 0;
-  await Promise.all(Array.from({ length: Math.min(concurrency, jobs.length) }, async () => {
-    while (next < jobs.length) await jobs[next++]();
-  }));
+
+  const pending = [...jobs];
+  const inFlightByHost = new Map();
+  const waiters = [];
+  function nextJobIndex() {
+    for (let i = 0; i < pending.length; i++) {
+      const host = pending[i].host;
+      if (!host || (inFlightByHost.get(host) ?? 0) < perHostMax) return i;
+    }
+    return -1;
+  }
+  async function worker() {
+    for (;;) {
+      if (!pending.length) return;
+      const idx = nextJobIndex();
+      if (idx < 0) {
+        await new Promise(resolve => waiters.push(resolve));
+        continue;
+      }
+      const [job] = pending.splice(idx, 1);
+      if (job.host) inFlightByHost.set(job.host, (inFlightByHost.get(job.host) ?? 0) + 1);
+      try {
+        await job.run();
+      } finally {
+        if (job.host) {
+          const left = (inFlightByHost.get(job.host) ?? 1) - 1;
+          if (left <= 0) inFlightByHost.delete(job.host);
+          else inFlightByHost.set(job.host, left);
+        }
+        while (waiters.length) waiters.shift()();
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(concurrency, jobs.length) }, worker));
+
   const byStatus = Object.fromEntries(priority.map(s => [s, 0]));
   let iconWarnings = 0, sources = 0, skippedHomes = 0;
   for (const row of rows) {
@@ -115,6 +222,18 @@ export async function checkWatched(targets, { concurrency = 8, timeoutMs = 15000
   }
   const summary = { total: rows.length, failed: rows.length - byStatus.ok, byStatus, iconWarnings, sources, skippedHomes };
   return { summary, rows };
+}
+
+function summarize(rows) {
+  const byStatus = Object.fromEntries(priority.map(s => [s, 0]));
+  let iconWarnings = 0, sources = 0, skippedHomes = 0;
+  for (const row of rows) {
+    byStatus[row.status] = (byStatus[row.status] ?? 0) + 1;
+    if (row.warnings?.includes("icon_unavailable")) iconWarnings++;
+    sources += row.sources.length;
+    skippedHomes += row.sources.filter(s => s.checks.home.status === "skipped").length;
+  }
+  return { total: rows.length, failed: rows.length - (byStatus.ok ?? 0), byStatus, iconWarnings, sources, skippedHomes };
 }
 
 async function loadSnapshot(path, remote, timeoutMs) {
@@ -147,21 +266,28 @@ function positive(value, option, max = Number.MAX_SAFE_INTEGER) {
 }
 
 async function main() {
-  const flags = ["index", "index-url", "watchlist", "out", "limit", "only", "concurrency", "timeout-ms"];
+  const flags = ["index", "index-url", "watchlist", "out", "limit", "only", "concurrency", "timeout-ms", "languages", "engine-smoke"];
   const { values: args } = parseArgs({ options: Object.fromEntries(flags.map(k => [k, { type: "string" }])) });
   if (!!args.index === !!args["index-url"] || !args.watchlist || !args.out) {
-    throw new Error("Usage: healthcheck.mjs (--index <file> | --index-url <url>) --watchlist <file> --out <report.json> [--only <packageName>] [--limit N] [--concurrency N] [--timeout-ms N]");
+    throw new Error("Usage: healthcheck.mjs (--index <file> | --index-url <url>) --watchlist <file> --out <report.json> [--only <packageName>] [--limit N] [--concurrency N] [--timeout-ms N] [--languages en,fr,all] [--engine-smoke <smoke.json>]");
   }
   const started = Date.now();
   const concurrency = positive(args.concurrency ?? 8, "concurrency", 64);
   const timeoutMs = positive(args["timeout-ms"] ?? 15000, "timeout-ms", 2147483647);
   const limit = args.limit === undefined ? undefined : positive(args.limit, "limit");
+  const languages = args.languages ? args.languages.split(",").map(s => s.trim()).filter(Boolean) : undefined;
   const { index, upstreamCommit } = await loadSnapshot(args.index, args["index-url"], timeoutMs);
-  const targets = selectWatched(index, readJson(args.watchlist), { only: args.only, limit });
-  const { summary, rows } = await checkWatched(targets, { concurrency, timeoutMs });
+  const targets = selectWatched(index, readJson(args.watchlist), { only: args.only, limit, languages });
+  let { summary, rows } = await checkWatched(targets, { concurrency, timeoutMs });
+  if (args["engine-smoke"]) {
+    rows = mergeEngineSmoke(rows, readJson(args["engine-smoke"]));
+    summary = summarize(rows);
+  }
   const report = {
     schemaVersion: 1, generatedAt: new Date().toISOString(), upstreamCommit,
-    durationMs: Date.now() - started, concurrency, timeoutMs, summary, rows,
+    durationMs: Date.now() - started, concurrency, timeoutMs,
+    ...(languages ? { languages } : {}),
+    summary, rows,
   };
   mkdirSync(dirname(args.out), { recursive: true });
   writeFileSync(args.out, JSON.stringify(report, null, 2) + "\n");

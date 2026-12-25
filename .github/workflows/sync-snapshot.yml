@@ -1,13 +1,13 @@
 name: Sync Upstream + Apply Patches
 
-# Keeps our `repo` branch an exact snapshot of Keiyoushi's `repo` branch,
+# Keeps our `repo` branch a snapshot of Keiyoushi's `repo` branch,
 # with our hot-fix overlay (patches.json on `main`) applied to index.json.
+# Stale unpatched index.pb / index.html are removed so clients never read
+# unpatched Keiyoushi data.
 #
 # Branch layout:
 #   main -> workflow, scripts, patches.json, watchlist(s)
-#   repo -> generated snapshot served to the app (index.json, index.pb, ...)
-#
-# Runs hourly, on every push to main (so patch edits are picked up), or manually.
+#   repo -> generated snapshot served to the app (index.json, .last-upstream-commit)
 
 on:
   schedule:
@@ -15,33 +15,59 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    paths:
+      - 'patches.json'
+      - 'scripts/apply-overlay.mjs'
+      - 'scripts/check-repo.mjs'
+      - '.github/workflows/sync-snapshot.yml'
 
 permissions:
   contents: write
 
+concurrency:
+  group: sync-repo-snapshot
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout main
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: main
           path: main
+          persist-credentials: false
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
 
       - name: Build snapshot + apply overlay -> repo branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_SIGNING_KEY: "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
         run: |
-          set -e
+          set -euo pipefail
           git clone --depth 1 --branch repo https://github.com/keiyoushi/extensions.git /tmp/upstream
-          cd /tmp/upstream
-          UPSTREAM_COMMIT=$(git rev-parse HEAD)
-          rm -rf .git
-          git init -q -b repo
+          UPSTREAM_COMMIT=$(git -C /tmp/upstream rev-parse HEAD)
+          rm -rf /tmp/upstream/.git
+
+          if git ls-remote --exit-code --heads "https://github.com/${GITHUB_REPOSITORY}.git" repo >/dev/null 2>&1; then
+            git clone --depth 20 --branch repo "https://github.com/${GITHUB_REPOSITORY}.git" /tmp/repo-out
+          else
+            mkdir -p /tmp/repo-out
+            git -C /tmp/repo-out init -q -b repo
+          fi
+
+          # Replace tracked content cleanly while preserving branch commit history for rollback.
+          find /tmp/repo-out -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a /tmp/upstream/. /tmp/repo-out/
+          rm -f /tmp/repo-out/index.pb /tmp/repo-out/index.html
+
+          cd /tmp/repo-out
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
@@ -52,13 +78,20 @@ jobs:
             --patches "$GITHUB_WORKSPACE/main/patches.json" \
             --out ./index.json
 
-          node "$GITHUB_WORKSPACE/main/scripts/check-repo.mjs" --index ./index.json
+          node "$GITHUB_WORKSPACE/main/scripts/check-repo.mjs" \
+            --index ./index.json \
+            --min-extensions 1000 \
+            --expected-signing-key "$EXPECTED_SIGNING_KEY" \
+            --reject-extension-list-url
+
           git add -A
           if git diff --cached --quiet; then
             echo "No changes since last snapshot."
           else
             git commit -q -m "Snapshot: $(date -u +'%Y-%m-%d %H:%M UTC') from keiyoushi @ ${UPSTREAM_COMMIT}"
-            git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
-            git push -q --force origin repo
+            if ! git remote get-url origin >/dev/null 2>&1; then
+              git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+            fi
+            git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push -q origin HEAD:repo
             echo "Pushed updated repo branch."
           fi

@@ -27,11 +27,11 @@ jobs:
     env:
       FORK: ${{ vars.EXTENSIONS_SOURCE_REPO || 'OWNER/extensions-source' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: main
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
 
@@ -51,7 +51,7 @@ jobs:
           [[ "$RUN" =~ ^[0-9]+$ && "$ATTEMPT" =~ ^[0-9]+$ ]] || { echo "No successful health run"; exit 1; }
           echo "run=$RUN" >> "$GITHUB_OUTPUT"
           echo "name=extension-health-$RUN-$ATTEMPT" >> "$GITHUB_OUTPUT"
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           github-token: ${{ github.token }}
           run-id: ${{ steps.health.outputs.run }}
@@ -64,7 +64,7 @@ jobs:
           set -euo pipefail
           [[ "$FORK" =~ ^[a-zA-Z0-9_-]+/[a-zA-Z0-9_.-]+$ && "${FORK,,}" != owner/* && "${FORK,,}" != keiyoushi/* ]] ||
             { echo "Set EXTENSIONS_SOURCE_REPO to your fork (owner/repo)"; exit 1; }
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           repository: ${{ env.FORK }}
           token: ${{ secrets.EXTENSIONS_SOURCE_TOKEN }}
@@ -82,7 +82,7 @@ jobs:
             --source-dir extension-source --history health/history.json \
             --validate-cmd "node \"$GITHUB_WORKSPACE/scripts/check-repair.mjs\"" \
             --out health/reports/repair-report.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: extension-repair-${{ github.run_id }}-${{ github.run_attempt }}
           path: health/reports/repair-report.json
@@ -101,6 +101,14 @@ jobs:
             }
           }
           JS
+      # Create draft PRs BEFORE persisting pendingReview=true on main so a failed
+      # PR API call cannot permanently suppress future retries.
+      - name: Create or refresh draft PRs in the source fork
+        env:
+          GH_TOKEN: ${{ secrets.EXTENSIONS_SOURCE_TOKEN }}
+        run: |
+          node scripts/repair-pr.mjs --repo "$FORK" --source-dir extension-source \
+            --report health/reports/repair-report.json
       - name: Persist history on main
         env:
           GH_TOKEN: ${{ github.token }}
@@ -110,11 +118,6 @@ jobs:
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
               commit -m "Update extension repair history" -- health/history.json
+            git -c credential.helper= -c 'credential.helper=!gh auth git-credential' pull --rebase origin main
             git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
           fi
-      - name: Create or refresh draft PRs in the source fork
-        env:
-          GH_TOKEN: ${{ secrets.EXTENSIONS_SOURCE_TOKEN }}
-        run: |
-          node scripts/repair-pr.mjs --repo "$FORK" --source-dir extension-source \
-            --report health/reports/repair-report.json

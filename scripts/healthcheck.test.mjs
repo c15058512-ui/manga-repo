@@ -10,12 +10,18 @@ import { extractEvidence } from "./fetch-evidence.mjs";
 const normal = "<article>Chapter 1</article>".repeat(10);
 
 test("challenge status and interstitials take precedence over tiny/error pages", () => {
-  for (const code of [403, 503]) assert.equal(classifyHome(code, ""), "challenge_suspected");
+  assert.equal(classifyHome(403, ""), "challenge_suspected");
+  assert.equal(classifyHome(503, ""), "http_error");
+  assert.equal(classifyHome(503, "", { server: "cloudflare" }), "challenge_suspected");
+  assert.equal(classifyHome(202, ""), "challenge_suspected");
+  assert.equal(classifyHome(202, normal, { "x-amzn-waf-action": "challenge" }), "challenge_suspected");
   for (const marker of ["<title>Just a moment...</title>", "DDoS-Guard", "Verify you are human",
     "Please solve the CAPTCHA", "Captcha required", "<div class='h-captcha'>", "/cdn-cgi/challenge-platform/", "_cf_chl_opt"]) {
     assert.equal(classifyHome(200, marker), "challenge_suspected", marker);
   }
   assert.equal(classifyHome(200, normal + "cdn.cloudflare.com"), "ok");
+  // Healthy full-size page with an embedded captcha widget should not false-positive.
+  assert.equal(classifyHome(200, "<main>" + normal + "</main><div class='g-recaptcha'></div>"), "ok");
 });
 
 test("detect parking pages without treating ordinary HTTP errors as parked", () => {
